@@ -169,9 +169,9 @@ theorem geom_mean_R_cancellation (a b : Int) (h1 : b ≤ a) (h2 : a ≤ 2 * b) :
     the cleared numerator (a - b) * |b*c - a*d| is strictly positive iff p > 1 and q != p. -/
 theorem theta_pos_iff (a b c d : Int) (h1 : b ≤ a) :
     0 < (a - b) * Int.ofNat (b * c - a * d).natAbs ↔ (b < a ∧ b * c ≠ a * d) := by
-  constructo
+  constructor
   · intro hpos
-    constructo
+    constructor
     · rcases Int.lt_or_eq_of_le h1 with hlt | heq
       · exact hlt
       · have hz : a - b = 0 := by omega
@@ -247,9 +247,9 @@ theorem lemma5_failure_exponent_identity (a b : Int) :
 /-- The Lemma 5 obstruction exponent is strictly negative iff 1 < p < 2 (for p = a/b in [1, 2]). -/
 theorem lemma5_failure_neg_iff (a b : Int) (h1 : b ≤ a) (h2 : a ≤ 2 * b) :
     -((a - b) * (2 * b - a)) < 0 ↔ (b < a ∧ a < 2 * b) := by
-  constructo
+  constructor
   · intro hlt
-    constructo
+    constructor
     · rcases Int.lt_or_eq_of_le h1 with h | heq
       · exact h
       · have hz : a - b = 0 := by omega

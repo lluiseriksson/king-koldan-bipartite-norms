@@ -52,8 +52,8 @@ def rat_pow_interval(x: Fraction, num: int, den: int, scale_digits: int = 20):
     a = -num if neg else num
     # Compute x^a = P / Q
     xp = x ** a
-    P = xp.numerato
-    Q = xp.denominato
+    P = xp.numerator
+    Q = xp.denominator
     # We want floor/ceil of (P / Q)^(1/den) * S where S = 10^scale_digits
     S = 10 ** scale_digits
     # (P * S^den) / Q = m_num // Q (floor) and ceil
@@ -85,8 +85,8 @@ def rat_pow_interval(x: Fraction, num: int, den: int, scale_digits: int = 20):
 def format_interval_dec(lo: Fraction, hi: Fraction, digits: int = 6):
     """Format certified decimal lower (floor) and upper (ceil) bounds."""
     scale = 10 ** digits
-    a = (lo.numerator * scale) // lo.denominato
-    b = (hi.numerator * scale + hi.denominator - 1) // hi.denominato
+    a = (lo.numerator * scale) // lo.denominator
+    b = (hi.numerator * scale + hi.denominator - 1) // hi.denominator
     assert a <= b
     s_lo = f"{a // scale}.{a % scale:0{digits}d}"
     s_hi = f"{b // scale}.{b % scale:0{digits}d}"
@@ -95,8 +95,8 @@ def format_interval_dec(lo: Fraction, hi: Fraction, digits: int = 6):
 def format_floor_match(lo: Fraction, hi: Fraction, digits: int = 6):
     """Format truncated decimal prefix when floor(lo*10^d) == floor(hi*10^d)."""
     scale = 10 ** digits
-    a = (lo.numerator * scale) // lo.denominato
-    b = (hi.numerator * scale) // hi.denominato
+    a = (lo.numerator * scale) // lo.denominator
+    b = (hi.numerator * scale) // hi.denominator
     assert a == b, f"Prefix mismatch: {a} vs {b}"
     return f"{a // scale}.{a % scale:0{digits}d}" 
 
