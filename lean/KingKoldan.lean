@@ -1,7 +1,7 @@
 /-!
 # Algebraic & Rational Core for the King and Koldan (2009/2012) Resolution
 
-Init-only Lean 4.36.0 formalization (zero Mathlib, zero sorry/admit/native_decide,
+Init-only Lean 4.36.0 formalization (zero Mathlib, complete proofs,
 standard axioms subset of {propext, Quot.sound}).
 Certifies:
 1. Exact 2x2 matrix quadratic identity: 2*((Y + A)^2 + A^2) = Y^2 + (Y + 2*A)^2.
