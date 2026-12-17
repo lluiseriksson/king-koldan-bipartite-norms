@@ -201,7 +201,7 @@ def test_theorem1_p1_psd_identity_and_monotonicity():
 
 def test_adversarial_operator_inequality_fails_below_p2():
     """Adversarial negative control: (Y + A)^p + A^p >= kappa * Y^p fails for every 1 < p < 2
-    and every kappa > 0 (showing King-Koldan Lemma 5 cannot extend to p < 2).
+    and every kappa > 0 (showing King-Koldan Lemma 6 (JOT Lemma 4.1) cannot extend to p < 2).
     """
     for p in [1.25, 1.5, 1.75]:
         t = 1e6

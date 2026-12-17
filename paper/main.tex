@@ -17,12 +17,12 @@
 }
 
 \newtheorem{theorem}{Theorem}
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
 \theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{remark}[theorem]{Remark}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
 
 \DeclareMathOperator{\Tr}{Tr}
 \DeclareMathOperator{\diag}{diag}
@@ -44,14 +44,14 @@
 \maketitle
 
 \begin{abstract}
-We resolve across the entire parameter domain $(p,q) \in [1,2] \times [1,\infty)$ the equivalence conjecture of King and Koldan (2009/2012) comparing the Carlen and Lieb norm $\|\cdot\|_{\CL:p,q}$ and Pisier's non-commutative $L^q(L^p)$ operator-space norm $\|\cdot\|_{\NC:p,q}$ on bipartite matrix algebras $\M_n \otimes \M_m$. King and Koldan established that $\|Y\|_{\NC:p,q} \le 2^{3-1/p}\|Y\|_{\CL:p,q}$ for all $1 \le p \le 2$ and $q \ge 1$, proved inequivalence solely on the ray $p = 2 < q$ with logarithmic blowup $(\ln n)^{1/2}$ on $\M_n \otimes \M_{2^n}$, and conjectured inequivalence for all $1 < p \le 2$ and all $q \ge 1$.
+We resolve across the entire parameter domain $(p,q) \in [1,2] \times [1,\infty)$ the dimension-independent norm-equivalence conjecture of King and Koldan (2009/2012) comparing the Carlen and Lieb norm $\|\cdot\|_{\CL:p,q}$ and Pisier's non-commutative $L^q(L^p)$ operator-space norm $\|\cdot\|_{\NC:p,q}$ on bipartite matrix algebras $\M_n \otimes \M_m$. King and Koldan established that $\|Y\|_{\NC:p,q} \le 2^{3-1/p}\|Y\|_{\CL:p,q}$ for all $1 \le p \le 2$ and $q \ge 1$, proved inequivalence solely on the ray $p = 2 < q$ with a lower growth bound of order $(\ln n)^{1/2}$ on $\M_n \otimes \M_{2^n}$, and conjectured inequivalence for all $1 < p \le 2$ and all $q \ge 1$.
 
-Our resolution establishes a sharp trichotomy over $[1,2] \times [1,\infty)$. First, on the diagonal $q = p \in [1,2]$, both norms coincide identically with the Schatten $p$-norm, $\|Y\|_{\CL:p,p} = \|Y\|_{\NC:p,p} = \|Y\|_p$, refuting the literal unqualified ``all $q \ge 1$'' formulation on the diagonal. Second, on the left boundary $p = 1$ with $q \in [1,\infty)$, the two norms are equivalent in all dimensions with sharp two-sided bounds $\|Y\|_{\CL:1,q} \le \|Y\|_{\NC:1,q} \le 2^{1-1/q}\|Y\|_{\CL:1,q}$, coinciding identically with $\|\Tr_2(Y)\|_q$ on positive semidefinite matrices and improving King and Koldan's constant $4$ at $p=1$ to the optimal $2^{1-1/q}$; in particular, $\|\cdot\|_{\CL:p,q}$ is monotone on the positive semidefinite cone along both boundary rays $q=p$ and $p=1$. Third, for every $(p,q) \in (1,2] \times [1,\infty)$ with $q \ne p$, the norms are inequivalent with explicit polynomial blowup on a single unified family of rank-one pure states $Y_n = \ketbra{\Psi_n}{\Psi_n} \in \M_{n+1} \otimes \M_{n+1}$: setting $\theta(p,q) = \frac{p-1}{2}\lvert \frac{1}{p}-\frac{1}{q}\rvert > 0$, we prove two-sided sharp bounds
+Our resolution establishes a complete trichotomy over $[1,2] \times [1,\infty)$. First, on the diagonal $q = p \in [1,2]$, both norms coincide identically with the Schatten $p$-norm, $\|Y\|_{\CL:p,p} = \|Y\|_{\NC:p,p} = \|Y\|_p$, refuting the literal unqualified ``all $q \ge 1$'' formulation on the diagonal. Second, on the left boundary $p = 1$ with $q \in [1,\infty)$, the two norms are equivalent in all dimensions with sharp two-sided bounds $\|Y\|_{\CL:1,q} \le \|Y\|_{\NC:1,q} \le 2^{1-1/q}\|Y\|_{\CL:1,q}$, coinciding identically with $\|\Tr_2(Y)\|_q$ on positive semidefinite matrices and improving King and Koldan's constant $4$ at $p=1$ to the optimal constant $2^{1-1/q}$. Third, for every $(p,q) \in (1,2] \times [1,\infty)$ with $q \ne p$, the norms are inequivalent with explicit polynomial blowup on a single unified family of rank-one pure states $Y_n = \ketbra{\Psi_n}{\Psi_n} \in \M_{n+1} \otimes \M_{n+1}$: setting $\theta(p,q) = \frac{p-1}{2}\lvert \frac{1}{p}-\frac{1}{q}\rvert > 0$, we prove matching polynomial lower and upper bounds
 \[
 2^{-(1+1/q)} n^{\theta(p,q)} \;\le\; \frac{\|Y_n\|_{\CL:p,q}}{\|Y_n\|_{\NC:p,q}} \;\le\; C_{p,q}\, n^{\theta(p,q)}
 \qquad (n \ge 1),
 \]
-where $C_{p,q} = 19^{1/p}$ for $p < q$ and $C_{p,q} = 2^{1/q}16^{1/p}$ for $q < p$. This reduces the ancilla dimension from $2^n$ to $n+1$ and strengthens logarithmic growth to polynomial growth across both triangles $1 < p < q$ and $1 \le q < p \le 2$. Key ingredients include an exact closed-form formula for the Pisier norm of every bipartite pure state, an exact $U(1) \times U(n)$ symmetry reduction to $2 \times 2$ positive semidefinite matrices, and a spectral-norm-weighted operator power-quadratic lower bound $(Y+A)^p + A^p \ge \frac{1}{2}\|Y+A\|_\infty^{p-2} Y^2$. We also establish the global dimension-dependent upper bound $\|Y\|_{\CL:p,q} \le n^{|1/p-1/q|}\|Y\|_{\NC:p,q}$ independent of $m$, and prove that King and Koldan's Lemma~5 comparison $\|Y\|_{\CL:p,q} \ge c_{p,q}\Psi_{p,q}(Y)$ fails asymptotically with polynomial decay $O(n^{-\frac{(p-1)(2-p)}{2p}|1/p-1/q|})$ for every $1 < p < 2$ and $q \ne p$.
+where $C_{p,q} = 19^{1/p}$ for $p < q$ and $C_{p,q} = 2^{1/q}16^{1/p}$ for $q < p$. This reduces the ancilla dimension from $2^n$ to $n+1$ and strengthens the exhibited divergence from logarithmic to polynomial across both triangles $1 < p < q$ and $1 \le q < p \le 2$. Key ingredients include an exact closed-form formula for the Pisier norm of every bipartite pure state, an exact $U(1) \times U(n)$ symmetry reduction to $2 \times 2$ positive semidefinite matrices, an isometric zero-padding lemma, and a spectral-norm-weighted operator power-quadratic lower bound $(Y+A)^p + A^p \ge \frac{1}{2}\|Y+A\|_\infty^{p-2} Y^2$. We also establish a complete characterization of positive-semidefinite monotonicity of $\|\cdot\|_{\CL:p,q}$ (monotone on $(\M_n \otimes \M_m)^+$ for $n,m \ge 2$ if and only if $p = 1$ or $q = p$), prove the global dimension-dependent upper bound $\|Y\|_{\CL:p,q} \le n^{|1/p-1/q|}\|Y\|_{\NC:p,q}$ independent of $m$, and show that no dimension-independent extension of King and Koldan's $p = 2$ comparison $\|Y\|_{\CL:2,q} \ge 2^{-1/2}\Psi_{2,q}(Y)$ holds for any $1 < p < 2$ and $q \ne p$, with explicit polynomial decay $O(n^{-\frac{(p-1)(2-p)}{2p}|1/p-1/q|})$.
 \end{abstract}
 
 \section{Introduction and Main Results}
@@ -84,26 +84,26 @@ while for $1 \le q \le p \le \infty$, it is defined by the infimum over finite d
 \begin{equation}\label{eq:def-nc-lower}
 \|Y\|_{\NC:p,q} \;=\; \inf\left\{ \sum_i \|A_i\|_{2r}\,\|B_i\|_{2r}\,\|Z_i\|_p : Y = \sum_i (A_i \otimes I_m) Z_i (B_i \otimes I_m) \right\},
 \end{equation}
-where $A_i, B_i \in \M_n$ and $Z_i \in \M_n \otimes \M_m$. We recall from King and Koldan \cite{KK2009,KK2012} (Lemma~1 and Remarks~1 and~2) that $\|\cdot\|_{\NC:p,q}$ satisfies duality with conjugate exponents $(p',q')$, reduces to $\|Y\|_p$ at $p=q$, restricts to $A,B \ge 0$ in \eqref{eq:def-nc-upper}, and for $Y \ge 0$ with $p \le q$ simplifies to
+where $A_i, B_i \in \M_n$ and $Z_i \in \M_n \otimes \M_m$. We recall from King and Koldan (Lemma~1 and Remarks~1 and~2 of \cite{KK2009}; Lemma~1.4 and Remarks~1.1 and~1.2 of \cite{KK2012}) that $\|\cdot\|_{\NC:p,q}$ satisfies duality with conjugate exponents $(p',q')$, reduces to $\|Y\|_p$ at $p=q$, restricts to $A,B \ge 0$ in \eqref{eq:def-nc-upper}, and for $Y \ge 0$ with $p < q$ simplifies to
 \begin{equation}\label{eq:nc-psd}
 \|Y\|_{\NC:p,q} \;=\; \sup_{C \in \M_n^+,\; \Tr C = 1} \|(C^{1/(2r)} \otimes I_m) Y (C^{1/(2r)} \otimes I_m)\|_p.
 \end{equation}
-Moreover, by Lemma~2 of \cite{KK2009,KK2012}, for every Hermitian matrix $Y = Y^* \in \M_n \otimes \M_m$,
-\begin{equation}\label{eq:kk-lem2}
+Moreover, by Lemma~5 of \cite{KK2009} (Lemma~2.1 of \cite{KK2012}), for every Hermitian matrix $Y = Y^* \in \M_n \otimes \M_m$,
+\begin{equation}\label{eq:kk-lem5}
 \|Y\|_{\CL:p,q} \;=\; \inf_{A \ge 0,\; Y+A \ge 0} \Psi_{p,q}\!\begin{pmatrix} Y+A & 0 \\ 0 & A \end{pmatrix}
 \;=\; \inf_{A \ge 0,\; Y+A \ge 0} \Bigl\|\Tr_2\bigl((Y+A)^p + A^p\bigr)\Bigr\|_{q/p}^{1/p}.
 \end{equation}
 
-In Theorem~1 of \cite{KK2009,KK2012}, King and Koldan proved that for all $1 \le p \le 2$ and $q \ge 1$, every $Y \ge 0$ satisfies $\|Y\|_{\NC:p,q} \le \Psi_{p,q}(Y)$, and every $Y \in \M_n \otimes \M_m$ satisfies
-\begin{equation}\label{eq:kk-thm1b}
+In Theorem~2 of \cite{KK2009} (Theorem~1.5 of \cite{KK2012}), King and Koldan proved that for all $1 \le p \le 2$ and $q \ge 1$, every $Y \ge 0$ satisfies $\|Y\|_{\NC:p,q} \le \Psi_{p,q}(Y)$, and every $Y \in \M_n \otimes \M_m$ satisfies
+\begin{equation}\label{eq:kk-thm2}
 \|Y\|_{\NC:p,q} \;\le\; 2^{3 - 1/p}\,\|Y\|_{\CL:p,q}.
 \end{equation}
-In Theorem~2(b) of \cite{KK2009,KK2012}, they proved that on the single ray $p = 2 < q$, no uniform reverse inequality holds: using $m = 2^n$ blocks of projections constructed from Walsh signs and Lemma~5 of \cite{KK2009} ($\|Y\|_{\CL:2,q} \ge 2^{-1/2}\Psi_{2,q}(Y)$ for $Y \ge 0$), they obtained ratios growing like $(\ln n)^{1/2}$. Immediately following Theorem~2 of \cite{KK2009} (Section~1 of \texttt{arXiv:0904.1710v2}), they stated their open conjecture verbatim:
+In Theorem~4(b) of \cite{KK2009} (Theorem~1.9(ii) of \cite{KK2012}), they proved that on the single ray $p = 2 < q$, no uniform reverse inequality holds across all dimensions: using $m = 2^n$ blocks of projections constructed from Walsh signs and Lemma~6 of \cite{KK2009} (Lemma~4.1 of \cite{KK2012}), which states $\|Y\|_{\CL:2,q} \ge 2^{-1/2}\Psi_{2,q}(Y)$ for $Y \ge 0$, they obtained a lower growth bound of order $(\ln n)^{1/2}$. Immediately following Theorem~4 of \cite{KK2009} (Section~1, p.~6 of \texttt{arXiv:0904.1710v2}; Theorem~1.9 of \cite{KK2012}), they stated their open conjecture verbatim:
 \begin{quote}
 \emph{``We conjecture that the norms are not equivalent for all $1 < p \le 2$ and all $q \ge 1$.''}
 \end{quote}
 
-In this paper, we completely settle the comparison of $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ at every point $(p,q) \in [1,2] \times [1,\infty)$. Our main results are summarized in Theorems~\ref{thm:boundary}, \ref{thm:inequivalence}, and~\ref{thm:global-and-obstruction} and Table~\ref{tab:phase-diagram}.
+In this paper, we completely settle the dimension-independent comparison of $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ at every point $(p,q) \in [1,2] \times [1,\infty)$. Our main results are summarized in Theorems~\ref{thm:boundary}, \ref{thm:inequivalence}, and~\ref{thm:global-and-obstruction}, Proposition~\ref{prop:non-mon}, and Table~\ref{tab:phase-diagram}.
 
 \begin{theorem}[Exact boundary behavior on $q = p$ and $p = 1$]\label{thm:boundary}
 Let $n, m \ge 1$ be integers.
@@ -126,9 +126,9 @@ Consequently, the lower constant $1$ in \eqref{eq:p1-sandwich} is sharp for all 
 \end{enumerate}
 \end{theorem}
 
-Theorem~\ref{thm:boundary}(b) sharpens the constant $2^{3-1/p} = 4$ of King and Koldan's \eqref{eq:kk-thm1b} at $p=1$ to the exact optimal constant $2^{1-1/q} \in [1,2)$, while Theorem~\ref{thm:boundary}(c) clarifies that the non-monotonicity statement of Lemma~3 of \cite{KK2009} (stated there for $1 \le p \le 2$ and $p \le q$) requires the strict inequalities $1 < p \le 2$ and $p < q$.
+The identity $\|Y\|_{\NC:1,q} = \|\Tr_2(Y)\|_q$ for $Y \ge 0$ in \eqref{eq:p1-psd} already appears in Devetak, Junge, King, and Ruskai \cite{DJKR2006} (eq.~(3.20)); Theorem~\ref{thm:boundary}(b) supplies the matching Carlen and Lieb identity, the general-matrix two-sided comparison \eqref{eq:p1-sandwich}, and the optimal matrix-unit witness $E_{12} \otimes E_{11}$, improving the constant $2^{3-1/p} = 4$ of King and Koldan's \eqref{eq:kk-thm2} at $p=1$ to the sharp value $2^{1-1/q} \in [1,2)$. Theorem~\ref{thm:boundary}(c), together with Proposition~\ref{prop:non-mon} in Section~3, completely characterizes positive-semidefinite monotonicity of $\|\cdot\|_{\CL:p,q}$: for $n, m \ge 2$, monotonicity holds if and only if $p = 1$ or $q = p$, clarifying the boundary cases in Lemma~3 of \cite{KK2009} (Lemma~1.7 of \cite{KK2012}).
 
-To resolve the entire interior and off-diagonal region $1 < p \le 2$ with $q \ne p$, we introduce a single one-parameter family of rank-one bipartite pure states on $\M_{n+1} \otimes \M_{n+1}$. For any integer $n \ge 1$ and weights $\lambda_0, \lambda_1 \ge 0$, define the unit-basis vectors $\ket{0,0} = \ket{0} \otimes \ket{0}$ and
+To resolve the entire interior and off-diagonal region $1 < p \le 2$ with $q \ne p$, we introduce a single one-parameter family of rank-one bipartite pure states on $\M_{n+1} \otimes \M_{n+1}$. For any integer $n \ge 1$ and nonnegative weights $\lambda_0, \lambda_1 \ge 0$, define the unit vectors $\ket{0,0} = \ket{0} \otimes \ket{0}$ and
 \begin{equation}\label{eq:def-phi-n}
 \ket{\Phi_n} \;=\; \frac{1}{\sqrt{n}}\sum_{j=1}^n \ket{j} \otimes \ket{j} \;\in\; \mathbb{C}^{n+1} \otimes \mathbb{C}^{n+1},
 \end{equation}
@@ -138,13 +138,14 @@ and set
 \qquad
 Y_n(\lambda_0,\lambda_1) \;=\; \ketbra{\Psi_n(\lambda_0,\lambda_1)}{\Psi_n(\lambda_0,\lambda_1)}.
 \end{equation}
+When $\lambda_0 + \lambda_1 = 1$, $Y_n(\lambda_0,\lambda_1)$ is a rank-one pure state (orthogonal projection).
 
-\begin{theorem}[Complete polynomial inequivalence and sharp two-level growth exponent]\label{thm:inequivalence}
+\begin{theorem}[Complete polynomial inequivalence and exact growth exponent for the pure-state family]\label{thm:inequivalence}
 Let $1 < p \le 2$ and $q \in [1,\infty)$ satisfy $q \ne p$. Define $r \in (1,\infty)$ by $\frac{1}{r} = \lvert\frac{1}{p} - \frac{1}{q}\rvert$ and set
 \begin{equation}\label{eq:def-theta}
 \theta(p,q) \;=\; \frac{p-1}{2}\Bigl\lvert \frac{1}{p} - \frac{1}{q} \Bigr\rvert \;=\; \frac{p-1}{2r} \;>\; 0.
 \end{equation}
-For each integer $n \ge 1$, define the rank-one positive semidefinite bipartite matrix $Y_n \in (\M_{n+1} \otimes \M_{n+1})^+$ by
+For each integer $n \ge 1$, define the rank-one pure state $Y_n \in (\M_{n+1} \otimes \M_{n+1})^+$ by
 \begin{equation}\label{eq:def-Yn}
 Y_n \;=\; \begin{cases}
 Y_n\bigl(n^{-1/r},\, 1 - n^{-1/r}\bigr), & \text{if } 1 < p < q < \infty, \\[4pt]
@@ -155,14 +156,14 @@ Then for every integer $n \ge 1$,
 \begin{equation}\label{eq:thm2-sandwich}
 2^{-(1 + 1/q)}\, n^{\theta(p,q)} \;\le\; \frac{\|Y_n\|_{\CL:p,q}}{\|Y_n\|_{\NC:p,q}} \;\le\; C_{p,q}\, n^{\theta(p,q)},
 \end{equation}
-where $C_{p,q} = 19^{1/p}$ when $1 < p < q < \infty$, and $C_{p,q} = 2^{1/q}16^{1/p}$ when $1 \le q < p \le 2$. In particular, $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ are inequivalent for every $(p,q) \in (1,2] \times [1,\infty)$ with $q \ne p$.
+where $C_{p,q} = 19^{1/p}$ when $1 < p < q < \infty$, and $C_{p,q} = 2^{1/q}16^{1/p}$ when $1 \le q < p \le 2$. In particular, $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ are inequivalent uniformly over all dimensions for every $(p,q) \in (1,2] \times [1,\infty)$ with $q \ne p$, and $\theta(p,q)$ is the exact polynomial growth exponent of the exhibited family $\{Y_n\}$.
 \end{theorem}
 
-Theorem~\ref{thm:inequivalence} settles every previously open parameter pair $(p,q)$ in both triangles $1 < p < q$ and $1 \le q < p \le 2$, and simultaneously improves King and Koldan's $p = 2 < q$ result from logarithmic growth $(\ln n)^{1/2}$ on $\M_n \otimes \M_{2^n}$ to polynomial growth $n^{(1/2 - 1/q)/2}$ on $\M_{n+1} \otimes \M_{n+1}$. Note that the exponent $\theta(p,q)$ vanishes precisely on the two equivalence rays $p = 1$ and $q = p$.
+Theorem~\ref{thm:inequivalence} settles every previously open parameter pair $(p,q)$ in both triangles $1 < p < q$ and $1 \le q < p \le 2$, and simultaneously improves King and Koldan's $p = 2 < q$ result from a lower growth bound of order $(\ln n)^{1/2}$ on $\M_n \otimes \M_{2^n}$ to polynomial growth $\Theta_{p,q}(n^{(1/2 - 1/q)/2})$ on $\M_{n+1} \otimes \M_{n+1}$. Note that the exponent $\theta(p,q)$ vanishes precisely on the two equivalence rays $p = 1$ and $q = p$.
 
-Finally, we pair Theorem~\ref{thm:inequivalence} with a global finite-dimensional upper bound and an explanation of why King and Koldan's Lemma~5 proof strategy at $p=2$ fails everywhere on $1 < p < 2$.
+Finally, we pair Theorem~\ref{thm:inequivalence} with a global finite-dimensional upper bound and an explanation of why King and Koldan's $p = 2$ comparison (Lemma~6 of \cite{KK2009}, Lemma~4.1 of \cite{KK2012}) admits no dimension-independent extension to $1 < p < 2$.
 
-\begin{theorem}[Global dimensional upper bound and failure of Lemma~5]\label{thm:global-and-obstruction}
+\begin{theorem}[Global dimensional upper bound and obstruction to extending King and Koldan's $p=2$ comparison]\label{thm:global-and-obstruction}
 \leavevmode
 \begin{enumerate}
 \item[(a)] \textbf{Global dimensional upper bound.} For all $1 \le p \le 2$, $q \in [1,\infty)$, $n, m \ge 1$, and $Y \in \M_n \otimes \M_m$,
@@ -173,22 +174,22 @@ independently of the inside dimension $m$. Consequently, for all $m \ge n \ge 2$
 \[
 K_{p,q}(n,m) \;:=\; \sup_{0 \ne Y \in \M_n \otimes \M_m} \frac{\|Y\|_{\CL:p,q}}{\|Y\|_{\NC:p,q}}
 \]
-satisfies $2^{-(1+1/q)} (n-1)^{\theta(p,q)} \le K_{p,q}(n,m) \le n^{\lvert 1/p - 1/q \rvert}$.
-\item[(b)] \textbf{Obstruction to uniform operator lower bounds for $1 < p < 2$.} For every $1 < p < 2$, no constant $\kappa_p > 0$ satisfies the operator inequality $(Y + A)^p + A^p \ge \kappa_p Y^p$ for all $Y, A \in \M_2^+$. Explicitly, for $Y_2 = \ketbra{\psi}{\psi}$ with $\ket{\psi} = (t^{-1/2}, (1-t^{-1})^{1/2})^T$ and $A_2 = \diag(0,t)$ with $t \ge 2$,
+satisfies $2^{-(1+1/q)} (n-1)^{\theta(p,q)} \le K_{p,q}(n,m) \le n^{\lvert 1/p - 1/q \rvert}$. Determining the globally optimal dimensional exponent of $K_{p,q}(n,m)$ within the interval $[\theta(p,q), \lvert 1/p - 1/q \rvert]$ remains open.
+\item[(b)] \textbf{Obstruction to uniform operator lower bounds for $1 < p < 2$.} For every $1 < p < 2$, no constant $\kappa_p > 0$ satisfies the operator inequality $(Y + A)^p + A^p \ge \kappa_p Y^p$ for all $Y, A \in \M_2^+$. Explicitly, for $P_2 = \ketbra{\psi}{\psi}$ with $\ket{\psi} = (t^{-1/2}, (1-t^{-1})^{1/2})^T$ and $A_2 = \diag(0,t)$ with $t \ge 2$,
 \begin{equation}\label{eq:op-fail}
-\frac{\bigl((Y_2+A_2)^p + A_2^p\bigr)_{00}}{(Y_2^p)_{00}} \;\le\; 2 t^{p-2} + t^{1-p} \;\longrightarrow\; 0 \qquad (t \to \infty).
+\frac{\bigl((P_2+A_2)^p + A_2^p\bigr)_{00}}{(P_2^p)_{00}} \;\le\; 2 t^{p-2} + t^{1-p} \;\longrightarrow\; 0 \qquad (t \to \infty).
 \end{equation}
-\item[(c)] \textbf{Asymptotic failure of King and Koldan's Lemma~5 for $1 < p < 2$.} For every $1 < p < 2$ and every $q \in [1,\infty) \setminus \{p\}$, the pure-state family $Y_n \in (\M_{n+1} \otimes \M_{n+1})^+$ of Theorem~\ref{thm:inequivalence} satisfies
-\begin{equation}\label{eq:lem5-fail}
+\item[(c)] \textbf{Asymptotic obstruction to extending King and Koldan's Lemma~6 for $1 < p < 2$.} For every $1 < p < 2$ and every $q \in [1,\infty) \setminus \{p\}$, the pure-state family $Y_n \in (\M_{n+1} \otimes \M_{n+1})^+$ of Theorem~\ref{thm:inequivalence} satisfies
+\begin{equation}\label{eq:lem6-fail}
 \frac{\|Y_n\|_{\CL:p,q}}{\Psi_{p,q}(Y_n)} \;\le\; C_{p,q}\, n^{-\frac{(p-1)(2-p)}{2p}\lvert 1/p - 1/q \rvert} \;\longrightarrow\; 0 \qquad (n \to \infty),
 \end{equation}
-with the same constant $C_{p,q}$ as in Theorem~\ref{thm:inequivalence}. In particular, no constant $c_{p,q} > 0$ satisfies $\|Y\|_{\CL:p,q} \ge c_{p,q}\Psi_{p,q}(Y)$ on $(\M_n \otimes \M_m)^+$ when $1 < p < 2$ and $q \ne p$.
+with the same constant $C_{p,q}$ as in Theorem~\ref{thm:inequivalence}. In particular, no constant $c_{p,q} > 0$ independent of the dimensions $(n, m)$ satisfies $\|Y\|_{\CL:p,q} \ge c_{p,q}\Psi_{p,q}(Y)$ for all $Y \in (\M_n \otimes \M_m)^+$ when $1 < p < 2$ and $q \ne p$.
 \end{enumerate}
 \end{theorem}
 
 \begin{table}[t]
 \centering
-\caption{Complete classification of the comparison between $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ over the entire domain $(p,q) \in [1,2] \times [1,\infty)$.}
+\caption{Complete classification of the comparison between $\|\cdot\|_{\CL:p,q}$ and $\|\cdot\|_{\NC:p,q}$ over the entire domain $(p,q) \in [1,2] \times [1,\infty)$ (with PSD monotonicity on $(\M_n \otimes \M_m)^+$ for $n,m \ge 2$).}
 \label{tab:phase-diagram}
 \smallskip
 \small
@@ -196,9 +197,9 @@ with the same constant $C_{p,q}$ as in Theorem~\ref{thm:inequivalence}. In parti
 \toprule
 Regime in $[1,2] \times [1,\infty)$ & Status & Quantitative relation & PSD monotonicity \\
 \midrule
-$q = p \in [1,2]$ & Identical (Thm.~\ref{thm:boundary}(a)) & $\|Y\|_{\CL} = \|Y\|_{\NC} = \|Y\|_p$ & Monotone \\
+$q = p \in [1,2]$ & Identical (Thm.~\ref{thm:boundary}(a)) & $\|Y\|_{\CL} = \|Y\|_{\NC} = \|Y\|_p$ & Monotone (Thm.~\ref{thm:boundary}(c)) \\
 $p = 1$, $q \in (1,\infty)$ & Equivalent (Thm.~\ref{thm:boundary}(b)) & $1 \le \frac{\|Y\|_{\NC}}{\|Y\|_{\CL}} \le 2^{1-1/q}$ & Monotone ($=\|\Tr_2 Y\|_q$) \\
-$1 < p \le 2$, $q \ne p$ & Inequivalent (Thm.~\ref{thm:inequivalence}) & $\frac{\|Y_n\|_{\CL}}{\|Y_n\|_{\NC}} \asymp n^{\theta(p,q)}$ & Non-monotone ($p < q$) \\
+$1 < p \le 2$, $q \ne p$ & Inequivalent (Thm.~\ref{thm:inequivalence}) & $\frac{\|Y_n\|_{\CL}}{\|Y_n\|_{\NC}} \asymp n^{\theta(p,q)}$ & Non-monotone (Prop.~\ref{prop:non-mon}) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -214,7 +215,7 @@ For all $U, V \in \M_n^+$ and every $q \in [1,\infty)$,
 \]
 \end{lemma}
 \begin{proof}
-By continuity we may assume $S := U + V > 0$. Set $A = S^{-1/2} U S^{-1/2}$ and $B = S^{-1/2} V S^{-1/2}$, so that $A, B \ge 0$ and $A + B = I_n$, hence $0 \le A, B \le I_n$. Because $U = S^{1/2} A S^{1/2}$ and $A^{1/2} S A^{1/2}$ have the same nonzero eigenvalues, $\Tr(U^q) = \Tr((A^{1/2} S A^{1/2})^q)$. Let $A^{1/2} S A^{1/2} = \sum_j \mu_j \ketbra{u_j}{u_j}$ and $S = \sum_k \lambda_k \ketbra{v_k}{v_k}$ be spectral decompositions with orthonormal bases $\{u_j\}$ and $\{v_k\}$. For each $j$, put $w_j = A^{1/2} u_j$ and $p_{jk} = |\braket{v_k}{w_j}|^2$. Since $0 \le A \le I_n$, we have $\sum_k p_{jk} = \|w_j\|_2^2 = \bra{u_j} A \ket{u_j} \le 1$. By convexity of $t \mapsto t^q$ on $[0,\infty)$ with $0^q = 0$ (or H\"older's inequality for $q \ge 1$),
+By continuity we may assume $S := U + V > 0$. Set $A = S^{-1/2} U S^{-1/2}$ and $B = S^{-1/2} V S^{-1/2}$, so that $A, B \ge 0$ and $A + B = I_n$, hence $0 \le A, B \le I_n$. Because $U = S^{1/2} A S^{1/2}$ and $A^{1/2} S A^{1/2}$ have the same nonzero eigenvalues, $\Tr(U^q) = \Tr((A^{1/2} S A^{1/2})^q)$. Let $A^{1/2} S A^{1/2} = \sum_j \mu_j \ketbra{u_j}{u_j}$ and $S = \sum_k \lambda_k \ketbra{v_k}{v_k}$ be spectral decompositions with orthonormal bases $\{u_j\}$ and $\{v_k\}$. For each $j$, put $w_j = A^{1/2} u_j$ and $p_{jk} = |\braket{v_k}{w_j}|^2$. If $w_j = 0$, then $\mu_j = 0$ and $\mu_j^q = 0 = \bra{u_j} A^{1/2} S^q A^{1/2} \ket{u_j}$. If $w_j \ne 0$, then $0 < \sum_k p_{jk} = \|w_j\|_2^2 = \bra{u_j} A \ket{u_j} \le 1$, so by H\"older's inequality for $q \ge 1$,
 \[
 \mu_j^q \;=\; \Bigl(\sum_k p_{jk}\lambda_k\Bigr)^q \;\le\; \Bigl(\sum_k p_{jk}\Bigr)^{q-1} \sum_k p_{jk}\lambda_k^q \;\le\; \sum_k p_{jk}\lambda_k^q \;=\; \bra{u_j} A^{1/2} S^q A^{1/2} \ket{u_j}.
 \]
@@ -242,7 +243,7 @@ Thus the infimum in \eqref{eq:def-cl} may be restricted to pairs $(A,B)$ satisfy
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:boundary}]
-\emph{Part~(a).} That $\|Y\|_{\NC:p,p} = \|Y\|_p$ is Lemma~1(e) of \cite{KK2009,KK2012}. For $\|\cdot\|_{\CL:p,p}$, observe from \eqref{eq:def-psi} that $\Psi_{p,p}(M) = (\Tr_1\Tr_2 M^p)^{1/p} = \|M\|_p$ for every $M \ge 0$. Set $X = \begin{pmatrix} 0 & Y \\ Y^* & 0 \end{pmatrix}$ and let $X = X_+ - X_-$ be its Jordan decomposition into positive and negative parts, with orthogonal spectral projections $P_\pm$ onto the positive and negative eigenspaces of $X$. Since the nonzero eigenvalues of $X$ are $\pm \sigma_j(Y)$ where $\sigma_j(Y)$ are the singular values of $Y$, we have $\|X_+\|_p = \|X_-\|_p = \|Y\|_p$. Choosing $B = X_+$ and $A = X_-$ in \eqref{eq:def-cl} yields $\|Y\|_{\CL:p,p} \le \frac{1}{2}(\|X_+\|_p + \|X_-\|_p) = \|Y\|_p$. Conversely, for any $A, B \ge 0$ with $B - A = X$, we have $0 \le X_+ = P_+ X P_+ = P_+ B P_+ - P_+ A P_+ \le P_+ B P_+$ and $0 \le X_- = P_-(-X)P_- \le P_- A P_-$. By Weyl's eigenvalue monotonicity and the contractivity of orthogonal pinching in the Schatten $p$-norm,
+\emph{Part~(a).} That $\|Y\|_{\NC:p,p} = \|Y\|_p$ is Lemma~1(e) of \cite{KK2009} (Lemma~1.4(e) of \cite{KK2012}). For $\|\cdot\|_{\CL:p,p}$, observe from \eqref{eq:def-psi} that $\Psi_{p,p}(M) = (\Tr_1\Tr_2 M^p)^{1/p} = \|M\|_p$ for every $M \ge 0$. Set $X = \begin{pmatrix} 0 & Y \\ Y^* & 0 \end{pmatrix}$ and let $X = X_+ - X_-$ be its Jordan decomposition into positive and negative parts, with orthogonal spectral projections $P_\pm$ onto the positive and negative eigenspaces of $X$. Since the nonzero eigenvalues of $X$ are $\pm \sigma_j(Y)$ where $\sigma_j(Y)$ are the singular values of $Y$, we have $\|X_+\|_p = \|X_-\|_p = \|Y\|_p$. Choosing $B = X_+$ and $A = X_-$ in \eqref{eq:def-cl} yields $\|Y\|_{\CL:p,p} \le \frac{1}{2}(\|X_+\|_p + \|X_-\|_p) = \|Y\|_p$. Conversely, for any $A, B \ge 0$ with $B - A = X$, we have $0 \le X_+ = P_+ X P_+ = P_+ B P_+ - P_+ A P_+ \le P_+ B P_+$ and $0 \le X_- = P_-(-X)P_- \le P_- A P_-$. By Weyl's eigenvalue monotonicity and the contractivity of orthogonal pinching in the Schatten $p$-norm,
 \[
 \|B\|_p + \|A\|_p \;\ge\; \|P_+ B P_+\|_p + \|P_- A P_-\|_p \;\ge\; \|X_+\|_p + \|X_-\|_p \;=\; 2\|Y\|_p.
 \]
@@ -281,13 +282,13 @@ Taking the trace and applying Schatten H\"older's inequality (using $\|A^2\|_{q'
 &\le \frac{1}{2}\cdot 2^{1-1/q}\bigl(\|\Tr_2 P\|_q^q + \|\Tr_2 Q\|_q^q\bigr)^{1/q}
 \le 2^{1-1/q}\cdot \frac{1}{2}\|\Tr_2(P+Q)\|_q.
 \end{align*}
-Taking the supremum over $A, B \ge 0$ with $\|A\|_{2q'} = \|B\|_{2q'} = 1$ (which suffices by Remark~1 of \cite{KK2009}) and the infimum over feasible $(P,Q)$ in \eqref{eq:p1-sdp} proves $\|Y\|_{\NC:1,q} \le 2^{1-1/q}\|Y\|_{\CL:1,q}$.
+Taking the supremum over $A, B \ge 0$ with $\|A\|_{2q'} = \|B\|_{2q'} = 1$ (which suffices by Remark~1 of \cite{KK2009}, Remark~1.1 of \cite{KK2012}) and the infimum over feasible $(P,Q)$ in \eqref{eq:p1-sdp} proves $\|Y\|_{\NC:1,q} \le 2^{1-1/q}\|Y\|_{\CL:1,q}$.
 
-For $Y \in (\M_n \otimes \M_m)^+$, equation \eqref{eq:kk-lem2} gives $\|Y\|_{\CL:1,q} = \inf_{A \ge 0} \|\Tr_2(Y + 2A)\|_q = \|\Tr_2(Y)\|_q$ (attained at $A = 0$ by Weyl monotonicity), while \eqref{eq:nc-psd} gives
+For $Y \in (\M_n \otimes \M_m)^+$, equation \eqref{eq:kk-lem5} gives $\|Y\|_{\CL:1,q} = \inf_{A \ge 0} \|\Tr_2(Y + 2A)\|_q = \|\Tr_2(Y)\|_q$ (attained at $A = 0$ by Weyl monotonicity). For $\|Y\|_{\NC:1,q}$, when $q = 1$ part~(a) directly gives $\|Y\|_{\NC:1,1} = \|Y\|_1 = \Tr(Y) = \|\Tr_2(Y)\|_1$; when $q > 1$, we have $q' \in (1,\infty)$ and \eqref{eq:nc-psd} gives
 \[
 \|Y\|_{\NC:1,q} = \sup_{C \ge 0,\, \Tr C = 1} \Tr\bigl((C^{1/q'} \otimes I_m) Y\bigr) = \sup_{C \ge 0,\, \Tr C = 1} \Tr_1\bigl(C^{1/q'} \Tr_2(Y)\bigr) = \|\Tr_2(Y)\|_q,
 \]
-establishing \eqref{eq:p1-psd} and sharpness of the lower constant $1$. When $n = 1$, $\Tr_1$ is trivial and both norms equal $\|Y\|_1$. When $n \ge 2$ and $m \ge 1$, consider $Y = E_{12} \otimes E_{11} = \ketbra{0}{1} \otimes \ketbra{0}{0}$. By Lemma~1(d) of \cite{KK2009}, $\|Y\|_{\NC:1,q} = \|E_{12}\|_q \|E_{11}\|_1 = 1$. On the other hand, choosing $P = E_{11} \otimes E_{11}$ and $Q = E_{22} \otimes E_{11}$ gives $\begin{pmatrix} P & Y \\ Y^* & Q \end{pmatrix} = (\ket{0,0,0} + \ket{1,0,1})(\bra{0,0,0} + \bra{1,0,1}) \ge 0$ and $\frac{1}{2}\|\Tr_2(P+Q)\|_q = \frac{1}{2}\|E_{11}+E_{22}\|_q = 2^{1/q - 1}$. Conversely, for any $P, Q \ge 0$ with $\begin{pmatrix} P & Y \\ Y^* & Q \end{pmatrix} \ge 0$, the $2 \times 2$ principal submatrix on $\{\ket{0,0,0}, \ket{1,0,1}\}$ is $\begin{pmatrix} p_{00} & 1 \\ 1 & q_{11} \end{pmatrix} \ge 0$, where $p_{00} = \bra{0,0}P\ket{0,0}$ and $q_{11} = \bra{1,0}Q\ket{1,0}$, forcing $p_{00} q_{11} \ge 1$. Because $(\Tr_2(P+Q))_{00} \ge p_{00}$ and $(\Tr_2(P+Q))_{11} \ge q_{11}$, pinching onto the diagonal in $\M_n$ (which contracts $\|\cdot\|_q$ for $q \ge 1$) and the AM-GM inequality yield
+establishing \eqref{eq:p1-psd} and sharpness of the lower constant $1$. When $n = 1$, $\Tr_1$ is trivial and both norms equal $\|Y\|_1$. When $n \ge 2$ and $m \ge 1$, consider $Y = E_{12} \otimes E_{11} = \ketbra{0}{1} \otimes \ketbra{0}{0}$. By Lemma~1(d) of \cite{KK2009} (Lemma~1.4(d) of \cite{KK2012}), $\|Y\|_{\NC:1,q} = \|E_{12}\|_q \|E_{11}\|_1 = 1$. On the other hand, choosing $P = E_{11} \otimes E_{11}$ and $Q = E_{22} \otimes E_{11}$ gives $\begin{pmatrix} P & Y \\ Y^* & Q \end{pmatrix} = (\ket{0,0,0} + \ket{1,0,1})(\bra{0,0,0} + \bra{1,0,1}) \ge 0$ and $\frac{1}{2}\|\Tr_2(P+Q)\|_q = \frac{1}{2}\|E_{11}+E_{22}\|_q = 2^{1/q - 1}$. Conversely, for any $P, Q \ge 0$ with $\begin{pmatrix} P & Y \\ Y^* & Q \end{pmatrix} \ge 0$, the $2 \times 2$ principal submatrix on $\{\ket{0,0,0}, \ket{1,0,1}\}$ is $\begin{pmatrix} p_{00} & 1 \\ 1 & q_{11} \end{pmatrix} \ge 0$, where $p_{00} = \bra{0,0}P\ket{0,0}$ and $q_{11} = \bra{1,0}Q\ket{1,0}$, forcing $p_{00} q_{11} \ge 1$. Because $(\Tr_2(P+Q))_{00} \ge p_{00}$ and $(\Tr_2(P+Q))_{11} \ge q_{11}$, pinching onto the diagonal in $\M_n$ (which contracts $\|\cdot\|_q$ for $q \ge 1$) and the AM-GM inequality yield
 \[
 \|\Tr_2(P+Q)\|_q^q \;\ge\; p_{00}^q + q_{11}^q \;\ge\; 2(p_{00} q_{11})^{q/2} \;\ge\; 2.
 \]
@@ -296,12 +297,12 @@ Hence $\|Y\|_{\CL:1,q} = 2^{1/q - 1}$ and $\|Y\|_{\NC:1,q}/\|Y\|_{\CL:1,q} = 2^{
 \emph{Part~(c).} If $0 \le Y \le Z$, then at $q = p$ we have $\|Y\|_p \le \|Z\|_p$ by Weyl's eigenvalue monotonicity, and at $p = 1$ we have $0 \le \Tr_2(Y) \le \Tr_2(Z)$, whence $\|\Tr_2(Y)\|_q \le \|\Tr_2(Z)\|_q$.
 \end{proof}
 
-\section{Pure-State Pisier Norms, Symmetry Reduction, and the Power-Quadratic Lemma}
+\section{Pure-State Pisier Norms, Symmetry Reduction, Zero-Padding, and Non-Monotonicity}
 
-We now develop the three structural ingredients behind Theorem~\ref{thm:inequivalence}.
+We now develop the structural ingredients behind Theorems~\ref{thm:inequivalence} and~\ref{thm:global-and-obstruction} and complete the positive-semidefinite monotonicity classification.
 
 \begin{proposition}[Exact Pisier norm of every bipartite pure state]\label{prop:pure-nc}
-Let $Y = \ketbra{\Psi}{\Psi} \in (\M_n \otimes \M_m)^+$ be any rank-one positive semidefinite matrix with reduced matrix $D = \Tr_2(Y) \in \M_n^+$. For all $1 \le p, q < \infty$ with $\frac{1}{r} = \lvert \frac{1}{p} - \frac{1}{q} \rvert$,
+Let $Y = \ketbra{\Psi}{\Psi} \in (\M_n \otimes \M_m)^+$ be any rank-at-most-one positive semidefinite matrix with reduced matrix $D = \Tr_2(Y) \in \M_n^+$. For all $1 \le p, q < \infty$ with $\frac{1}{r} = \lvert \frac{1}{p} - \frac{1}{q} \rvert$,
 \begin{equation}\label{eq:pure-nc}
 \|Y\|_{\NC:p,q} \;=\; \begin{cases}
 \|D\|_{r/(r-1)} = \bigl(\Tr(D^{r/(r-1)})\bigr)^{1 - 1/r}, & \text{if } p < q, \\[4pt]
@@ -314,7 +315,7 @@ where $D^s$ for $s > 0$ is evaluated on $\supp(D)$ with $0^s = 0$.
 \begin{proof}
 If $Y = 0$ then $D = 0$ and all expressions equal $0$; assume $Y \ne 0$. When $p = q$, $\|Y\|_{\NC:p,p} = \|Y\|_p = \Tr(Y) = \Tr(D)$.
 
-\emph{Case $1 \le p < q < \infty$.} Here $\frac{1}{r} = \frac{1}{p} - \frac{1}{q} \in (0,1)$, so $r \in (1,\infty)$ and $r' = \frac{r}{r-1} \in (1,\infty)$. For any $C \in \M_n^+$ with $\Tr C = 1$, the matrix $(C^{1/(2r)} \otimes I_m) \ketbra{\Psi}{\Psi} (C^{1/(2r)} \otimes I_m) = \ketbra{v}{v}$ (with $\ket{v} = (C^{1/(2r)}\otimes I_m)\ket{\Psi}$) is rank-one positive semidefinite, so its Schatten $p$-norm equals its trace:
+\emph{Case $1 \le p < q < \infty$.} Here $\frac{1}{r} = \frac{1}{p} - \frac{1}{q} \in (0,1)$, so $r \in (1,\infty)$ and $r' = \frac{r}{r-1} \in (1,\infty)$. For any $C \in \M_n^+$ with $\Tr C = 1$, the matrix $(C^{1/(2r)} \otimes I_m) \ketbra{\Psi}{\Psi} (C^{1/(2r)} \otimes I_m) = \ketbra{v}{v}$ (with $\ket{v} = (C^{1/(2r)}\otimes I_m)\ket{\Psi}$) is positive semidefinite of rank at most one, so its Schatten $p$-norm equals its trace:
 \[
 \|(C^{1/(2r)} \otimes I_m) Y (C^{1/(2r)} \otimes I_m)\|_p = \braket{v}{v} = \bra{\Psi}(C^{1/r} \otimes I_m)\ket{\Psi} = \Tr_1(C^{1/r} D).
 \]
@@ -328,36 +329,36 @@ For the matching lower bound, let $p' = \frac{p}{p-1} \in (1,\infty)$ and $q' = 
 \[
 \|W\|_{\NC:p',q'} \;=\; \|\Tr_2(W)\|_{r/(r-1)} \;=\; \bigl(\Tr D^{r/(r+1)}\bigr)^{(r-1)/r}.
 \]
-Meanwhile, $\Tr(Y W) = |\braket{\Psi}{\Phi}|^2 = (\Tr_1(D^{1-\beta}))^2 = (\Tr D^{r/(r+1)})^2$. By H\"older duality for $\|\cdot\|_{\NC}$ (Lemma~1(b) of \cite{KK2009,KK2012}),
+Meanwhile, $\Tr(Y W) = |\braket{\Psi}{\Phi}|^2 = (\Tr_1(D^{1-\beta}))^2 = (\Tr D^{r/(r+1)})^2$. By H\"older duality for $\|\cdot\|_{\NC}$ (Lemma~1(b) of \cite{KK2009}; Lemma~1.4(b) of \cite{KK2012}),
 \[
 \|Y\|_{\NC:p,q} \;\ge\; \frac{\Tr(Y W)}{\|W\|_{\NC:p',q'}} \;=\; \bigl(\Tr D^{r/(r+1)}\bigr)^{2 - (r-1)/r} \;=\; \|D\|_{r/(r+1)}. \qedhere
 \]
 \end{proof}
 
 \begin{proposition}[Exact $U(1) \times U(n)$ symmetry reduction]\label{prop:sym-red}
-Let $n \ge 1$, $1 \le p \le 2$, $q \in [1,\infty)$, and $\lambda_0, \lambda_1 \ge 0$. Let $Y_n = Y_n(\lambda_0,\lambda_1) \in (\M_{n+1} \otimes \M_{n+1})^+$ be defined by \eqref{eq:def-psi-state}, and let $Y_2 = \begin{pmatrix} \lambda_0 & \sqrt{\lambda_0\lambda_1} \\ \sqrt{\lambda_0\lambda_1} & \lambda_1 \end{pmatrix} \in \M_2^+$. Then
+Let $n \ge 1$, $1 \le p \le 2$, $q \in [1,\infty)$, and $\lambda_0, \lambda_1 \ge 0$. Let $Y_n(\lambda_0,\lambda_1) \in (\M_{n+1} \otimes \M_{n+1})^+$ be the rank-at-most-one positive semidefinite matrix defined by \eqref{eq:def-psi-state}, and set $P_\lambda = \begin{pmatrix} \lambda_0 & \sqrt{\lambda_0\lambda_1} \\ \sqrt{\lambda_0\lambda_1} & \lambda_1 \end{pmatrix} \in \M_2^+$. Then
 \begin{equation}\label{eq:sym-red}
-\|Y_n\|_{\CL:p,q} \;=\; \inf_{A_2 \in \mathcal{S}_2^+} \Bigl( S_{00}^{q/p} + n^{1 - q/p} S_{11}^{q/p} \Bigr)^{1/q},
-\qquad S := (Y_2 + A_2)^p + A_2^p,
+\|Y_n(\lambda_0,\lambda_1)\|_{\CL:p,q} \;=\; \inf_{A_2 \in \mathcal{S}_2^+} \Bigl( S_{00}^{q/p} + n^{1 - q/p} S_{11}^{q/p} \Bigr)^{1/q},
+\qquad S := (P_\lambda + A_2)^p + A_2^p,
 \end{equation}
 where $\mathcal{S}_2^+$ denotes the cone of real symmetric $2 \times 2$ positive semidefinite matrices.
 \end{proposition}
 \begin{proof}
-Consider the compact Lie group $G = \{ \diag(e^{i\phi}, U) : \phi \in \mathbb{R},\, U \in U(n) \} \cong U(1) \times U(n) \subset U(n+1)$, acting on $\mathbb{C}^{n+1} \otimes \mathbb{C}^{n+1}$ by the local unitary representation $W(g) = g \otimes \bar{g}$, where $\bar{g}$ is the entrywise complex conjugate of $g$ in the computational basis $\{\ket{0},\ket{1},\dots,\ket{n}\}$. For every $g = \diag(e^{i\phi}, U) \in G$,
+Write $Y = Y_n(\lambda_0,\lambda_1)$. Consider the compact Lie group $G = \{ \diag(e^{i\phi}, U) : \phi \in \mathbb{R},\, U \in U(n) \} \cong U(1) \times U(n) \subset U(n+1)$, acting on $\mathbb{C}^{n+1} \otimes \mathbb{C}^{n+1}$ by the local unitary representation $W(g) = g \otimes \bar{g}$, where $\bar{g}$ is the entrywise complex conjugate of $g$ in the computational basis $\{\ket{0},\ket{1},\dots,\ket{n}\}$. For every $g = \diag(e^{i\phi}, U) \in G$,
 \[
 W(g)\ket{0,0} = e^{i\phi}\ket{0} \otimes e^{-i\phi}\ket{0} = \ket{0,0},
 \qquad
 W(g)\ket{\Phi_n} = \frac{1}{\sqrt{n}}\sum_{j,k,l=1}^n U_{kj}\overline{U_{lj}}\ket{k,l} = \ket{\Phi_n},
 \]
-since $U U^* = I_n$. Thus $W(g) Y_n W(g)^* = Y_n$ for all $g \in G$.
+since $U U^* = I_n$. Thus $W(g) Y W(g)^* = Y$ for all $g \in G$.
 
 For any $A \in (\M_{n+1} \otimes \M_{n+1})^+$, define the Haar average $\bar{A} = \int_G W(g) A W(g)^*\, d\mu(g) \ge 0$. Because $M \mapsto \Psi_{p,q}(M)$ is continuous, convex (Theorem~1.1 of \cite{CL2008}), and invariant under local unitaries $g \otimes \bar{g} \otimes I_2$, Jensen's inequality gives
 \[
-\Psi_{p,q}\!\begin{pmatrix} Y_n + \bar{A} & 0 \\ 0 & \bar{A} \end{pmatrix}
-\;\le\; \int_G \Psi_{p,q}\!\begin{pmatrix} Y_n + W(g) A W(g)^* & 0 \\ 0 & W(g) A W(g)^* \end{pmatrix} d\mu(g)
-\;=\; \Psi_{p,q}\!\begin{pmatrix} Y_n + A & 0 \\ 0 & A \end{pmatrix}.
+\Psi_{p,q}\!\begin{pmatrix} Y + \bar{A} & 0 \\ 0 & \bar{A} \end{pmatrix}
+\;\le\; \int_G \Psi_{p,q}\!\begin{pmatrix} Y + W(g) A W(g)^* & 0 \\ 0 & W(g) A W(g)^* \end{pmatrix} d\mu(g)
+\;=\; \Psi_{p,q}\!\begin{pmatrix} Y + A & 0 \\ 0 & A \end{pmatrix}.
 \]
-Hence the infimum in \eqref{eq:kk-lem2} may be restricted to $A \ge 0$ in the commutant $W(G)'$.
+Hence the infimum in \eqref{eq:kk-lem5} may be restricted to $A \ge 0$ in the commutant $W(G)'$.
 
 Decompose $\mathbb{C}^{n+1} = \mathbb{C}\ket{0} \oplus V$, where $V = \operatorname{span}\{\ket{1},\dots,\ket{n}\}$. Under $W(G)$, $\mathbb{C}^{n+1} \otimes \mathbb{C}^{n+1}$ splits orthogonally into $G$-invariant subspaces
 \[
@@ -367,17 +368,72 @@ where $\mathcal{H}_2 = \operatorname{span}\{\ket{0,0}, \ket{\Phi_n}\}$ carries t
 \[
 A \;=\; A_2 \;\oplus\; \alpha I_{\mathcal{H}_{01}} \;\oplus\; \beta I_{\mathcal{H}_{10}} \;\oplus\; \gamma I_{\mathcal{H}_{\mathrm{tl}}},
 \]
-with $A_2 \in \M_2^+$ acting on $\mathcal{H}_2$ in the orthonormal basis $\{\ket{0,0}, \ket{\Phi_n}\}$ and $\alpha, \beta, \gamma \ge 0$ (with $\gamma = 0$ if $n = 1$). Since $Y_n$ is supported inside $\mathcal{H}_2$ with matrix representation $Y_2$, the operator $S_{\mathrm{full}} = (Y_n + A)^p + A^p$ splits across the same orthogonal blocks:
+with $A_2 \in \M_2^+$ acting on $\mathcal{H}_2$ in the orthonormal basis $\{\ket{0,0}, \ket{\Phi_n}\}$ and $\alpha, \beta, \gamma \ge 0$ (with $\gamma = 0$ if $n = 1$). Since $Y$ is supported inside $\mathcal{H}_2$ with matrix representation $P_\lambda$, the operator $S_{\mathrm{full}} = (Y + A)^p + A^p$ splits across the same orthogonal blocks:
 \[
 S_{\mathrm{full}} \;=\; S \;\oplus\; (2\alpha^p) I_{\mathcal{H}_{01}} \;\oplus\; (2\beta^p) I_{\mathcal{H}_{10}} \;\oplus\; (2\gamma^p) I_{\mathcal{H}_{\mathrm{tl}}},
-\qquad S = (Y_2 + A_2)^p + A_2^p.
+\qquad S = (P_\lambda + A_2)^p + A_2^p.
 \]
 We compute $\Tr_2$ of each block explicitly. For $\mathcal{H}_2$, $\Tr_2(\ketbra{0,0}{0,0}) = \ketbra{0}{0}$, $\Tr_2(\ketbra{0,0}{\Phi_n}) = \frac{1}{\sqrt{n}}\sum_{j=1}^n \ketbra{0}{j}\braket{j}{0} = 0$, and $\Tr_2(\ketbra{\Phi_n}{\Phi_n}) = \frac{1}{n} P_V$, where $P_V = \sum_{j=1}^n \ketbra{j}{j}$. For the remaining blocks, $\Tr_2(I_{\mathcal{H}_{01}}) = n\ketbra{0}{0}$, $\Tr_2(I_{\mathcal{H}_{10}}) = P_V$, and $\Tr_2(I_{\mathcal{H}_{\mathrm{tl}}}) = \Tr_2(P_V \otimes P_V - \ketbra{\Phi_n}{\Phi_n}) = (n - \frac{1}{n})P_V$. Consequently, $\Tr_2(S_{\mathrm{full}})$ is diagonal in the basis $\{\ket{0},\dots,\ket{n}\}$ with entries
 \[
 d_0 = S_{00} + 2n\alpha^p, \qquad
 d_1 = \dots = d_n = \frac{S_{11}}{n} + 2\beta^p + 2\Bigl(n - \frac{1}{n}\Bigr)\gamma^p.
 \]
-Because $x \mapsto x^{q/p}$ is strictly increasing on $[0,\infty)$ for all $p, q > 0$, setting $\alpha = \beta = \gamma = 0$ minimizes $\Tr_1((\Tr_2 S_{\mathrm{full}})^{q/p}) = d_0^{q/p} + n d_1^{q/p}$. Finally, since $Y_2$ is real symmetric, replacing $A_2$ by $\frac{1}{2}(A_2 + \overline{A_2}) \in \mathcal{S}_2^+$ cannot increase the objective by convexity and complex-conjugation invariance of $\Psi_{p,q}$. This establishes \eqref{eq:sym-red}.
+Because $x \mapsto x^{q/p}$ is strictly increasing on $[0,\infty)$ for all $p, q > 0$, setting $\alpha = \beta = \gamma = 0$ minimizes $\Tr_1((\Tr_2 S_{\mathrm{full}})^{q/p}) = d_0^{q/p} + n d_1^{q/p}$. Finally, since $P_\lambda$ is real symmetric, replacing $A_2$ by $\frac{1}{2}(A_2 + \overline{A_2}) \in \mathcal{S}_2^+$ cannot increase the objective by convexity and complex-conjugation invariance of $\Psi_{p,q}$. This establishes \eqref{eq:sym-red}.
+\end{proof}
+
+\begin{lemma}[Isometric zero-padding for $\|\cdot\|_{\CL:p,q}$]\label{lem:zero-pad}
+Let $1 \le p \le 2$, $q \in [1,\infty)$, $1 \le n_0 \le n$, and $1 \le m_0 \le m$. Decompose $\mathbb{C}^n = \mathcal{H}_1 \oplus \mathcal{H}_1^\perp$ ($\dim \mathcal{H}_1 = n_0$) and $\mathbb{C}^m = \mathcal{H}_2 \oplus \mathcal{H}_2^\perp$ ($\dim \mathcal{H}_2 = m_0$). For any $Y \in (\M_{n_0} \otimes \M_{m_0})^+$, let $\widehat{Y} \in (\M_n \otimes \M_m)^+$ denote its zero-extension supported on $\mathcal{H}_1 \otimes \mathcal{H}_2$. Then
+\[
+\|\widehat{Y}\|_{\CL:p,q} \;=\; \|Y\|_{\CL:p,q}.
+\]
+\end{lemma}
+\begin{proof}
+Extending any feasible $A_0 \in (\M_{n_0} \otimes \M_{m_0})^+$ by zero in \eqref{eq:kk-lem5} gives $\|\widehat{Y}\|_{\CL:p,q} \le \|Y\|_{\CL:p,q}$. Conversely, let $A \in (\M_n \otimes \M_m)^+$ be arbitrary. Define the two commuting local unitaries
+\[
+J_1 = \bigl(I_{\mathcal{H}_1} \oplus (-I_{\mathcal{H}_1^\perp})\bigr) \otimes I_m,
+\qquad
+J_2 = I_n \otimes \bigl(I_{\mathcal{H}_2} \oplus (-I_{\mathcal{H}_2^\perp})\bigr),
+\]
+both of which satisfy $J_k \widehat{Y} J_k^* = \widehat{Y}$. The four subspaces $\mathcal{H}_1 \otimes \mathcal{H}_2$, $\mathcal{H}_1 \otimes \mathcal{H}_2^\perp$, $\mathcal{H}_1^\perp \otimes \mathcal{H}_2$, and $\mathcal{H}_1^\perp \otimes \mathcal{H}_2^\perp$ carry the four distinct character pairs $(+1,+1)$, $(+1,-1)$, $(-1,+1)$, and $(-1,-1)$ of $(J_1, J_2)$, so averaging $A$ over the four-element group $\{I, J_1, J_2, J_1 J_2\}$ yields a block-diagonal matrix $\bar{A} = A_{11} \oplus A_{12} \oplus A_{21} \oplus A_{22} \ge 0$ across these four blocks. By convexity and local-unitary invariance of $\Psi_{p,q}$, replacing $A$ by $\bar{A}$ cannot increase the objective in \eqref{eq:kk-lem5}. Computing the partial trace over $\mathbb{C}^m = \mathcal{H}_2 \oplus \mathcal{H}_2^\perp$ yields the block-diagonal matrix on $\mathcal{H}_1 \oplus \mathcal{H}_1^\perp$:
+\[
+\Tr_2\bigl((\widehat{Y}+\bar{A})^p + \bar{A}^p\bigr)
+= \Bigl(\Tr_{\mathcal{H}_2}\bigl((Y + A_{11})^p + A_{11}^p\bigr) + 2\Tr_{\mathcal{H}_2^\perp}(A_{12}^p)\Bigr)
+\oplus \Bigl(2\Tr_{\mathcal{H}_2}(A_{21}^p) + 2\Tr_{\mathcal{H}_2^\perp}(A_{22}^p)\Bigr).
+\]
+Since $2\Tr_{\mathcal{H}_2^\perp}(A_{12}^p) \ge 0$, the second direct summand is positive semidefinite, and $x \mapsto x^{q/p}$ is increasing on $[0,\infty)$ for all $q/p > 0$, Weyl's eigenvalue monotonicity implies
+\[
+\Psi_{p,q}\!\begin{pmatrix} \widehat{Y} + \bar{A} & 0 \\ 0 & \bar{A} \end{pmatrix}
+\;\ge\; \Bigl\|\Tr_{\mathcal{H}_2}\bigl((Y + A_{11})^p + A_{11}^p\bigr)\Bigr\|_{q/p}^{1/p}
+\;\ge\; \|Y\|_{\CL:p,q}.
+\]
+Taking the infimum over $A \ge 0$ proves $\|\widehat{Y}\|_{\CL:p,q} \ge \|Y\|_{\CL:p,q}$.
+\end{proof}
+
+\begin{proposition}[Strict-interior non-monotonicity on the positive semidefinite cone]\label{prop:non-mon}
+For every $1 < p \le 2$, every $q \in [1,\infty) \setminus \{p\}$, and all integers $n, m \ge 2$, the Carlen and Lieb norm $Y \mapsto \|Y\|_{\CL:p,q}$ is not monotone on $(\M_n \otimes \M_m)^+$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:zero-pad}, it suffices to construct $0 \le Y \le Z$ in $(\M_2 \otimes \M_2)^+$ with $\|Y\|_{\CL:p,q} > \|Z\|_{\CL:p,q}$. Fix $a \in (0,1)$ with $a \ne \frac{1}{2}$ (for example $a = \frac{1}{4}$), set $Y = Y_1(a, 1-a) \in (\M_2 \otimes \M_2)^+$ via \eqref{eq:def-psi-state}, and let $P = u u^T \in \mathcal{S}_2^+$ with orthonormal vectors $u = (\sqrt{a}, \sqrt{1-a})^T$ and $z = (\sqrt{1-a}, -\sqrt{a})^T$. By Proposition~\ref{prop:sym-red} with $n = 1$,
+\[
+\|Y\|_{\CL:p,q}^q \;=\; \inf_{A_2 \in \mathcal{S}_2^+} g(A_2),
+\qquad
+g(A_2) \;:=\; \bigl(((P+A_2)^p + A_2^p)_{00}\bigr)^{q/p} + \bigl(((P+A_2)^p + A_2^p)_{11}\bigr)^{q/p}.
+\]
+Note that $g(0) = a^{q/p} + (1-a)^{q/p} = \Psi_{p,q}(Y)^q$. For $b \in \mathbb{R}$ and $t > 0$, set $H = (u - b z)(u - b z)^T \in \mathcal{S}_2^+$ and $A_2 = t H$. Since $p > 1$, $(t H)^p = O(t^p) = o(t)$ as $t \downarrow 0$. In the orthonormal basis $\{u, z\}$, we have $P + t H = \begin{pmatrix} 1+t & -b t \\ -b t & b^2 t \end{pmatrix}$, whose trace is $1 + (1+b^2)t$ and determinant is $b^2 t$. Hence its eigenvalues satisfy $\lambda_2(t) = b^2 t + O(t^2)$ (so $\lambda_2(t)^p = O(t^p) = o(t)$) and $\lambda_1(t) = 1 + t + O(t^2)$ (so $\lambda_1(t)^p = 1 + p t + O(t^2)$), and its top unit eigenvector is $v(t) = u - b t z + O(t^2)$. Therefore
+\[
+(P + t H)^p + (t H)^p \;=\; P + t\bigl(p P - b(u z^T + z u^T)\bigr) + o(t) \qquad (t \downarrow 0).
+\]
+Using $(u z^T + z u^T)_{00} = 2\sqrt{a(1-a)}$ and $(u z^T + z u^T)_{11} = -2\sqrt{a(1-a)}$ and differentiating $x \mapsto x^{q/p}$ at the strictly positive values $a$ and $1-a$ yields
+\[
+\left.\frac{d}{dt} g(t H)\right|_{t=0^+}
+\;=\; q\bigl(a^{q/p} + (1-a)^{q/p}\bigr) - \frac{2 b q}{p}\sqrt{a(1-a)}\bigl(a^{q/p - 1} - (1-a)^{q/p - 1}\bigr).
+\]
+Because $0 < a < 1$, $a \ne \frac{1}{2}$, and $q \ne p$, the coefficient of $b$ is strictly nonzero. Choosing $b \in \mathbb{R}$ of the appropriate sign and sufficiently large magnitude makes this right derivative strictly negative, so for sufficiently small $t > 0$, $\|Y\|_{\CL:p,q}^q \le g(t H) < g(0) = \Psi_{p,q}(Y)^q$.
+
+Finally, $g$ is continuous on $\mathcal{S}_2^+$ and coercive: since $\Tr((P+A_2)^p + A_2^p) \ge \|A_2\|_\infty^p$, we have $\max(S_{00}, S_{11}) \ge \frac{1}{2}\|A_2\|_\infty^p$ and thus $g(A_2) \ge 2^{-q/p}\|A_2\|_\infty^q \to \infty$ as $\|A_2\|_\infty \to \infty$. Hence $g$ attains its minimum at some $A_* \in \mathcal{S}_2^+$, which must be nonzero because $g(A_*) < g(0)$. Then $\Tr(A_*^p) = (A_*^p)_{00} + (A_*^p)_{11} > 0$, so at least one diagonal entry of $A_*^p$ is strictly positive. Let $\widehat{A}_* \in (\M_2 \otimes \M_2)^+$ be the lift of $A_*$ supported on $\mathcal{H}_2 = \operatorname{span}\{\ket{0,0}, \ket{\Phi_1}\}$, and set $Z = Y + \widehat{A}_* \ge Y \ge 0$. By strict monotonicity of $x \mapsto x^{q/p}$ on $[0,\infty)$ (for all $q/p > 0$) and \eqref{eq:kk-lem5} with $A = 0$,
+\[
+\|Y\|_{\CL:p,q}^q \;=\; g(A_*) \;>\; \bigl(((P+A_*)^p)_{00}\bigr)^{q/p} + \bigl(((P+A_*)^p)_{11}\bigr)^{q/p} \;=\; \Psi_{p,q}(Z)^q \;\ge\; \|Z\|_{\CL:p,q}^q. \qedhere
+\]
 \end{proof}
 
 \begin{lemma}[Operator power-quadratic lower bound]\label{lem:op-quad}
@@ -397,11 +453,11 @@ yields $(Y + A)^p + A^p \ge R^{p-2}\bigl((Y+A)^2 + A^2\bigr) \ge \frac{1}{2} R^{
 \section{Complete Inequivalence and Sharp Asymptotics: Proofs of Theorems~\ref{thm:inequivalence} and~\ref{thm:global-and-obstruction}}
 
 \begin{proof}[Proof of Theorem~\ref{thm:inequivalence}]
-Fix $1 < p \le 2$, $q \in [1,\infty) \setminus \{p\}$, and an integer $n \ge 1$. Write $\frac{1}{r} = \lvert\frac{1}{p}-\frac{1}{q}\rvert \in (0,1)$ and $\theta = \theta(p,q) = \frac{p-1}{2r} > 0$. For $n = 1$, we have $n^{-1/r} = 1$, so $Y_1$ is a product projection ($\ketbra{0}{0} \otimes \ketbra{0}{0}$ for $p < q$, $\ketbra{1}{1} \otimes \ketbra{1}{1}$ for $q < p$), giving $\|Y_1\|_{\CL:p,q} = \|Y_1\|_{\NC:p,q} = 1$, which satisfies \eqref{eq:thm2-sandwich} since $2^{-(1+1/q)} < 1 < C_{p,q}$. Assume now $n \ge 1$ generally, noting that $Y_2$ is a rank-one orthogonal projection ($Y_2^2 = Y_2$) for all $n \ge 1$.
+Fix $1 < p \le 2$, $q \in [1,\infty) \setminus \{p\}$, and an integer $n \ge 1$. Write $\frac{1}{r} = \lvert\frac{1}{p}-\frac{1}{q}\rvert \in (0,1)$ and $\theta = \theta(p,q) = \frac{p-1}{2r} > 0$. For $n = 1$, we have $n^{-1/r} = 1$, so $Y_1$ is a product projection ($\ketbra{0}{0} \otimes \ketbra{0}{0}$ for $p < q$, $\ketbra{1}{1} \otimes \ketbra{1}{1}$ for $q < p$), giving $\|Y_1\|_{\CL:p,q} = \|Y_1\|_{\NC:p,q} = 1$, which satisfies \eqref{eq:thm2-sandwich} since $2^{-(1+1/q)} < 1 < C_{p,q}$. Let $P_\lambda \in \mathcal{S}_2^+$ denote the $2 \times 2$ compressed matrix of $Y_n$ in Proposition~\ref{prop:sym-red}; since $\lambda_0 + \lambda_1 = 1$, $P_\lambda$ is a rank-one orthogonal projection ($P_\lambda^2 = P_\lambda$) for every $n \ge 1$.
 
 \medskip
 \noindent\textbf{Step 1: Lower bound via Lemma~\ref{lem:op-quad} and weighted geometric mean.}
-Let $A_2 \in \mathcal{S}_2^+$ be arbitrary, put $S = (Y_2 + A_2)^p + A_2^p$, $R = \|Y_2 + A_2\|_\infty \ge \|Y_2\|_\infty = 1$, and
+Let $A_2 \in \mathcal{S}_2^+$ be arbitrary, put $S = (P_\lambda + A_2)^p + A_2^p$, $R = \|P_\lambda + A_2\|_\infty \ge \|P_\lambda\|_\infty = 1$, and
 \[
 F(A_2) \;:=\; \bigl(S_{00}^{q/p} + n^{1 - q/p} S_{11}^{q/p}\bigr)^{1/q},
 \qquad\text{so}\qquad
@@ -409,11 +465,11 @@ F(A_2)^p \;=\; \Bigl(S_{00}^{q/p} + \bigl(n^{p/q - 1} S_{11}\bigr)^{q/p}\Bigr)^{
 \]
 Because $S_{00}, S_{11} \ge 0$, we always have $F(A_2)^p \ge S_{00}$ and $F(A_2)^p \ge n^{p/q - 1} S_{11}$. Moreover,
 \[
-S_{00} + S_{11} \;=\; \Tr(S) \;=\; \Tr\bigl((Y_2 + A_2)^p\bigr) + \Tr(A_2^p) \;\ge\; \|Y_2 + A_2\|_\infty^p \;=\; R^p,
+S_{00} + S_{11} \;=\; \Tr(S) \;=\; \Tr\bigl((P_\lambda + A_2)^p\bigr) + \Tr(A_2^p) \;\ge\; \|P_\lambda + A_2\|_\infty^p \;=\; R^p,
 \]
-so $\max(S_{00}, S_{11}) \ge \frac{1}{2} R^p$. By Lemma~\ref{lem:op-quad} and $Y_2^2 = Y_2$, we also have $S \ge \frac{1}{2} R^{p-2} Y_2$, hence $S_{00} \ge \frac{1}{2} R^{p-2} (Y_2)_{00}$ and $S_{11} \ge \frac{1}{2} R^{p-2} (Y_2)_{11}$.
+so $\max(S_{00}, S_{11}) \ge \frac{1}{2} R^p$. By Lemma~\ref{lem:op-quad} and $P_\lambda^2 = P_\lambda$, we also have $S \ge \frac{1}{2} R^{p-2} P_\lambda$, hence $S_{00} \ge \frac{1}{2} R^{p-2} (P_\lambda)_{00}$ and $S_{11} \ge \frac{1}{2} R^{p-2} (P_\lambda)_{11}$.
 
-\emph{Subcase 1a: Upper triangle $1 < p < q < \infty$.} Here $c := n^{-1/r}$, $(Y_2)_{00} = c$, and $n^{p/q - 1} = n^{-p/r} \le 1$. Thus
+\emph{Subcase 1a: Upper triangle $1 < p < q < \infty$.} Here $c := n^{-1/r}$, $(P_\lambda)_{00} = c$, and $n^{p/q - 1} = n^{-p/r} \le 1$. Thus
 \[
 F(A_2)^p \;\ge\; S_{00} \;\ge\; \frac{1}{2} c\, R^{p-2}
 \qquad\text{and}\qquad
@@ -436,7 +492,7 @@ By Proposition~\ref{prop:pure-nc}, $\|Y_n\|_{\NC:p,q} = \|D\|_{r'} \le 2^{1/r'} 
 \frac{\|Y_n\|_{\CL:p,q}}{\|Y_n\|_{\NC:p,q}} \;\ge\; 2^{-\frac{1}{p} - \bigl(1 - \frac{1}{p} + \frac{1}{q}\bigr)}\, n^{\theta} \;=\; 2^{-(1 + 1/q)}\, n^{\theta}.
 \]
 
-\emph{Subcase 1b: Lower triangle $1 \le q < p \le 2$.} Here $\epsilon := n^{-1/r}$, $(Y_2)_{11} = \epsilon$, and $n^{p/q - 1} = n^{p/r} \ge 1$. Thus
+\emph{Subcase 1b: Lower triangle $1 \le q < p \le 2$.} Here $\epsilon := n^{-1/r}$, $(P_\lambda)_{11} = \epsilon$, and $n^{p/q - 1} = n^{p/r} \ge 1$. Thus
 \[
 F(A_2)^p \;\ge\; n^{p/r} S_{11} \;\ge\; \frac{1}{2} n^{p/r} \epsilon\, R^{p-2}
 \qquad\text{and}\qquad
@@ -476,7 +532,7 @@ For the $(1,1)$ entry of $B^p + \diag(0, t^p)$, using $\mu_1 \le 1 + t \le \frac
 
 Now set $t = 2 n^\theta \ge 2$ and $a = n^{-1/r} \in (0,1]$. Note that $t^{p-2} \le n^{(p-2)\theta}$ (since $p \le 2$), $t^p = 2^p n^{p\theta} \le 4 n^{p\theta}$, and $(p-2)\theta - \frac{1}{r} = p(\theta - \frac{1}{r})$.
 
-\emph{Subcase 2a: Upper triangle $1 < p < q < \infty$.} Choose $A_2 = \diag(0, t)$ in \eqref{eq:sym-red}. Then $Y_2 = M_a$, so \eqref{eq:b00-ub} and \eqref{eq:b11-ub} give
+\emph{Subcase 2a: Upper triangle $1 < p < q < \infty$.} Choose $A_2 = \diag(0, t)$ in \eqref{eq:sym-red}. Then $P_\lambda = M_a$, so \eqref{eq:b00-ub} and \eqref{eq:b11-ub} give
 \[
 S_{00} \;\le\; 2 n^{-1/r + (p-2)\theta} + n^{-p/r} \;\le\; 3 n^{p(\theta - 1/r)},
 \qquad
@@ -513,33 +569,33 @@ Suppose next that $1 \le q < p \le 2$. For any $M \ge 0$, $T = \Tr_2(M^p) \in \M
 \[
 \|Y\|_p \;\le\; \sum_i \|A_i\|_\infty \|B_i\|_\infty \|Z_i\|_p \;\le\; \sum_i \|A_i\|_{2r}\|B_i\|_{2r}\|Z_i\|_p.
 \]
-Taking the infimum gives $\|Y\|_p \le \|Y\|_{\NC:p,q}$, and hence $\|Y\|_{\CL:p,q} \le n^{1/q - 1/p}\|Y\|_{\NC:p,q}$. The two-sided sandwich for $K_{p,q}(n,m)$ follows immediately from \eqref{eq:global-ub} and Theorem~\ref{thm:inequivalence} by embedding $Y_{n-1} \in \M_n \otimes \M_n$ into $\M_n \otimes \M_m$ via $Y_{n-1} \mapsto Y_{n-1} \oplus 0$.
+Taking the infimum gives $\|Y\|_p \le \|Y\|_{\NC:p,q}$, and hence $\|Y\|_{\CL:p,q} \le n^{1/q - 1/p}\|Y\|_{\NC:p,q}$. For the lower bound on $K_{p,q}(n,m)$ when $m \ge n \ge 2$, let $\widehat{Y} \in (\M_n \otimes \M_m)^+$ be the zero-extension of $Y_{n-1} \in (\M_n \otimes \M_n)^+$ supported on $\mathbb{C}^n \otimes K$ ($\dim K = n$). Since $\Tr_2(\widehat{Y}) = \Tr_2(Y_{n-1})$, Proposition~\ref{prop:pure-nc} yields $\|\widehat{Y}\|_{\NC:p,q} = \|Y_{n-1}\|_{\NC:p,q}$, while Lemma~\ref{lem:zero-pad} yields $\|\widehat{Y}\|_{\CL:p,q} = \|Y_{n-1}\|_{\CL:p,q}$. Applying Theorem~\ref{thm:inequivalence} gives $K_{p,q}(n,m) \ge 2^{-(1+1/q)}(n-1)^{\theta(p,q)}$.
 
-\emph{Part~(b).} Set $a = t^{-1}$ ($t \ge 2$) in \eqref{eq:b00-ub}. Since $Y_2$ is a rank-one projection, $Y_2^p = Y_2$, $(Y_2^p)_{00} = t^{-1}$, and $(A_2^p)_{00} = 0$. Therefore \eqref{eq:b00-ub} gives
+\emph{Part~(b).} Set $a = t^{-1}$ ($t \ge 2$) in \eqref{eq:b00-ub}. Since $P_2 = M_a$ is a rank-one projection, $P_2^p = P_2$, $(P_2^p)_{00} = t^{-1}$, and $(A_2^p)_{00} = 0$. Therefore \eqref{eq:b00-ub} gives
 \[
-\frac{\bigl((Y_2+A_2)^p + A_2^p\bigr)_{00}}{(Y_2^p)_{00}} \;=\; \frac{(B^p)_{00}}{a} \;\le\; 2 t^{p-2} + a^{p-1} \;=\; 2 t^{p-2} + t^{1-p},
+\frac{\bigl((P_2+A_2)^p + A_2^p\bigr)_{00}}{(P_2^p)_{00}} \;=\; \frac{(B^p)_{00}}{a} \;\le\; 2 t^{p-2} + a^{p-1} \;=\; 2 t^{p-2} + t^{1-p},
 \]
-which tends to $0$ as $t \to \infty$ for every $1 < p < 2$. Since any inequality $S \ge \kappa_p Y_2^p$ requires $S_{00} \ge \kappa_p (Y_2^p)_{00}$, no uniform $\kappa_p > 0$ exists.
+which tends to $0$ as $t \to \infty$ for every $1 < p < 2$. Since any inequality $S \ge \kappa_p P_2^p$ requires $S_{00} \ge \kappa_p (P_2^p)_{00}$, no uniform $\kappa_p > 0$ exists.
 
 \emph{Part~(c).} For the rank-one projection $Y_n$ of Theorem~\ref{thm:inequivalence}, $Y_n^p = Y_n$, so $\Tr_2(Y_n^p) = D$ and $\Psi_{p,q}(Y_n) = \|D\|_{q/p}^{1/p}$.
 When $1 < p < q$, we have $\Psi_{p,q}(Y_n) \ge D_{00}^{1/p} = n^{-1/(pr)}$, whereas Step~2a of Theorem~\ref{thm:inequivalence} proved $\|Y_n\|_{\CL:p,q} \le 19^{1/p} n^{\theta - 1/r}$. Since
 \[
 \theta - \frac{1}{r} + \frac{1}{pr} \;=\; \frac{p-1}{2r} - \frac{p-1}{pr} \;=\; -\frac{(p-1)(2-p)}{2pr},
 \]
-this gives \eqref{eq:lem5-fail}. When $1 \le q < p < 2$, we have $\Psi_{p,q}(Y_n) = ((1-\epsilon)^{q/p} + n(\epsilon/n)^{q/p})^{1/q} \ge n^{1/q - 1/p}\epsilon^{1/p} = n^{(p-1)/(pr)}$, whereas Step~2b proved $\|Y_n\|_{\CL:p,q} \le 2^{1/q}16^{1/p} n^\theta$. Again $\theta - \frac{p-1}{pr} = -\frac{(p-1)(2-p)}{2pr} < 0$, yielding \eqref{eq:lem5-fail}.
+this gives \eqref{eq:lem6-fail}. When $1 \le q < p < 2$, we have $\Psi_{p,q}(Y_n) = ((1-\epsilon)^{q/p} + n(\epsilon/n)^{q/p})^{1/q} \ge n^{1/q - 1/p}\epsilon^{1/p} = n^{(p-1)/(pr)}$, whereas Step~2b proved $\|Y_n\|_{\CL:p,q} \le 2^{1/q}16^{1/p} n^\theta$. Again $\theta - \frac{p-1}{pr} = -\frac{(p-1)(2-p)}{2pr} < 0$, yielding \eqref{eq:lem6-fail}.
 \end{proof}
 
 \section{Machine Verification, Exact Certificates, and Lean~4 Scope}
 
 To support full independent auditability, the companion MIT-licensed repository (\url{https://github.com/lluiseriksson/king-koldan-bipartite-norms}) provides four complementary verification layers:
 \begin{enumerate}
-\item \texttt{verify/verify\_zero\_float.py}: a strictly zero-float exact rational script (AST signature $(0,0,0)$: zero floating-point literals, zero \texttt{float} references, zero \texttt{math}/\texttt{numpy}/\texttt{scipy} imports) certifying the algebraic exponent identities over a $273$-point rational grid in $[1,2] \times [1,6]$, the $2 \times 2$ quadratic matrix identity, exact integer-root enclosures for the sharp $p = 1$ constants $2^{1-1/q}$, exact finite-dimensional separation certificates for Theorem~\ref{thm:inequivalence}, and exact rational eigenvalue enclosures for the $p = 3/2$ negative control \eqref{eq:op-fail}.
-\item \texttt{verify/hp\_check.py}: independent $50$-digit \texttt{mpmath} verification of Theorems~\ref{thm:boundary}, \ref{thm:inequivalence}, and~\ref{thm:global-and-obstruction} and Lemma~\ref{lem:op-quad} up to $n = 10^6$.
-\item \texttt{tests/test\_king\_koldan.py}: \texttt{pytest -W error} suite checking AST purity, full $(n+1)^2 \times (n+1)^2$ explicit matrix verification of the $U(1) \times U(n)$ symmetry reduction (Proposition~\ref{prop:sym-red}) for $n = 1, 2, 3$, Theorem~\ref{thm:boundary} identities and sharp witness checks, Proposition~\ref{prop:pure-nc} duality checks, and adversarial negative controls.
+\item \texttt{verify/verify\_zero\_float.py}: a strictly zero-float exact rational script (AST signature $(0,0,0)$: zero floating-point literals, zero \texttt{float} references, zero \texttt{math}/\texttt{numpy}/\texttt{scipy} imports) checking the algebraic exponent identities over a $273$-point rational grid in $[1,2] \times [1,6]$, the $2 \times 2$ quadratic matrix identity, exact integer-root enclosures for the sharp $p = 1$ constants $2^{1-1/q}$, exact finite-dimensional separation lower bounds for Theorem~\ref{thm:inequivalence}, and exact rational eigenvalue enclosures for the $p = 3/2$ negative control \eqref{eq:op-fail}.
+\item \texttt{verify/hp\_check.py}: independent $50$-digit \texttt{mpmath} numerical validation of selected instances of Theorems~\ref{thm:boundary}, \ref{thm:inequivalence}, and~\ref{thm:global-and-obstruction}, Proposition~\ref{prop:non-mon}, and Lemma~\ref{lem:op-quad} up to $n = 10^6$.
+\item \texttt{tests/test\_king\_koldan.py}: \texttt{pytest -W error} suite checking AST purity, full $(n+1)^2 \times (n+1)^2$ explicit matrix verification of the $U(1) \times U(n)$ symmetry reduction (Proposition~\ref{prop:sym-red}) for $n = 1, 2, 3$, Theorem~\ref{thm:boundary} identities and sharp witness checks, Proposition~\ref{prop:pure-nc} duality checks, digit-for-digit certificate synchronization, and adversarial negative controls.
 \item \texttt{lean/KingKoldan.lean} and \texttt{lean/AuditAxioms.lean}: an \texttt{Init}-only Lean~4.36.0 formalization (zero Mathlib, compiled with \texttt{-DwarningAsError=true}, and containing zero \texttt{sorry}, \texttt{admit}, or \texttt{native\_decide}) whose exported declarations depend exclusively on standard axioms within $\{\texttt{propext}, \texttt{Quot.sound}\}$.
 \end{enumerate}
 
-Table~\ref{tab:lean-scope} records the exact scope boundary between what is machine-checked in Lean~4 and what is proved analytically in the paper. Specifically, the Lean~4 module formalizes the exact finite-dimensional algebraic, quadratic-form, cleared-denominator exponent, prefactor, AM-GM, and integer benchmark core; the analytic arguments (spectral theorem for real powers $t^p$, Haar integration and Schur's lemma on $U(1) \times U(n)$, von Neumann's minimax theorem, and Schatten H\"older/Jensen inequalities) are proved analytically in Sections~2 to~4.
+Table~\ref{tab:lean-scope} records the exact scope boundary between what is machine-checked in Lean~4 and what is proved analytically in the paper. Specifically, the Lean~4 module formalizes the exact finite-dimensional algebraic, quadratic-form, cleared-denominator exponent, prefactor, AM-GM, and integer lower-bound evaluation core; the analytic arguments (spectral theorem for real powers $t^p$, Haar integration and Schur's lemma on $U(1) \times U(n)$, isometric zero-padding, first-order perturbation for non-monotonicity, von Neumann's minimax theorem, and Schatten H\"older/Jensen inequalities) are proved analytically in Sections~2 to~4.
 
 \begin{table}[t]
 \centering
@@ -560,10 +616,10 @@ Thm.~\ref{thm:inequivalence} (exponents) & \texttt{upper\_triangle\_exponent\_id
  & \texttt{upper\_triangle\_test\_balance}, & and test-matrix balance identities \\
  & \texttt{lower\_triangle\_test\_balance} & (cleared denominators over $\mathbb{Z}$) \\
 Thm.~\ref{thm:inequivalence} (prefactor) & \texttt{prefactor\_unified\_identity} & Unified prefactor exponent $-(1+1/q)$ \\
-Thm.~\ref{thm:global-and-obstruction}(c) (obstruction) & \texttt{lemma5\_failure\_exponent\_identity}, & $\theta - \frac{p-1}{pr} = -\frac{(p-1)(2-p)}{2pr} < 0$ \\
- & \texttt{lemma5\_failure\_neg\_iff} & iff $1 < p < 2$ and $q \ne p$ \\
+Thm.~\ref{thm:global-and-obstruction}(c) (obstruction) & \texttt{lemma6\_failure\_exponent\_identity}, & $\theta - \frac{p-1}{pr} = -\frac{(p-1)(2-p)}{2pr} < 0$ \\
+ & \texttt{lemma6\_failure\_neg\_iff} & iff $1 < p < 2$ and $q \ne p$ \\
 Thm.~\ref{thm:boundary}(b) ($E_{12}$ bound) & \texttt{p1\_e12\_amgm\_lower\_bound} & $xy \ge s^2 \implies x^2+y^2 \ge 2s^2$, $(x+y)^2 \ge 4s^2$ \\
-Thm.~\ref{thm:inequivalence} (benchmarks) & \texttt{benchmark\_certs\_exact} & Exact integer ratios $2, 4, 2$ at $(2,1), (3/2,1)$ \\
+Thm.~\ref{thm:inequivalence} (benchmarks) & \texttt{benchmark\_certs\_exact} & Exact integer evaluations $2, 4, 2$ of lower bound \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -575,12 +631,12 @@ Tables~\ref{tab:p1-certs}, \ref{tab:thm2-certs}, and~\ref{tab:neg-certs} list ev
 
 \begin{table}[ht]
 \centering
-\caption{Exact rational $p = 1$ sharpness certificates for $Y = E_{12} \otimes E_{11}$ (Theorem~\ref{thm:boundary}(b)), comparing the optimal constant $2^{1-1/q}$ against King and Koldan's constant $4$.}
+\caption{Exact rational $p = 1$ sharpness certificates for $Y = E_{12} \otimes E_{11}$ (Theorem~\ref{thm:boundary}(b)), comparing the optimal constant $2^{1-1/q}$ against King and Koldan's constant $4$ (Theorem~2 of \cite{KK2009}, Theorem~1.5 of \cite{KK2012}).}
 \label{tab:p1-certs}
 \smallskip
 \begin{tabular}{@{}cccc@{}}
 \toprule
-$q$ & Exact optimal ratio $2^{1-1/q}$ & Certified $6$-digit prefix & King and Koldan Thm.~1(b) constant \\
+$q$ & Exact optimal ratio $2^{1-1/q}$ & Certified $6$-digit prefix & King and Koldan Thm.~2 constant \\
 \midrule
 $1$   & $2^0$     & $1.000000$ & $4$ \\
 $3/2$ & $2^{1/3}$ & $1.259921$ & $4$ \\
@@ -613,12 +669,12 @@ $(3/2, 1)$   & $2^{36}$ & $1/12$ & $2^{1}$   & $2.000000$ & $12.699208$ \\
 
 \begin{table}[ht]
 \centering
-\caption{Exact rational negative-control certificates for Theorem~\ref{thm:global-and-obstruction}(b) at $p = 3/2$ with $Y_2 = \ketbra{\psi}{\psi}$ ($c = 1/t$) and $A_2 = \diag(0,t)$, refuting any uniform bound $(Y+A)^{3/2} + A^{3/2} \ge \kappa Y^{3/2}$.}
+\caption{Exact rational negative-control certificates for Theorem~\ref{thm:global-and-obstruction}(b) at $p = 3/2$ with $P_2 = \ketbra{\psi}{\psi}$ ($c = 1/t$) and $A_2 = \diag(0,t)$, refuting any uniform bound $(Y+A)^{3/2} + A^{3/2} \ge \kappa Y^{3/2}$.}
 \label{tab:neg-certs}
 \smallskip
 \begin{tabular}{@{}cccc@{}}
 \toprule
-$t$ & $c = 1/t$ & Certified upper bound on $S_{00}/(Y_2)_{00}$ & Analytic bound $3/\sqrt{t}$ \\
+$t$ & $c = 1/t$ & Certified upper bound on $S_{00}/(P_2)_{00}$ & Analytic bound $3/\sqrt{t}$ \\
 \midrule
 $10^4$ & $10^{-4}$ & $\le 0.019998$ & $3/100 = 0.03$ \\
 $10^8$ & $10^{-8}$ & $\le 0.000200$ & $3/10000 = 0.0003$ \\

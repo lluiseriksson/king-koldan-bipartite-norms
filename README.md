@@ -10,7 +10,7 @@ We resolve across the full parameter domain $(p,q) \in [1,2] \times [1,\infty)$ 
 2. **Left boundary $p = 1$, $q \in [1,\infty)$:** $\|Y\|_{\mathrm{CL}:1,q} \le \|Y\|_{\mathrm{NC}:1,q} \le 2^{1-1/q}\|Y\|_{\mathrm{CL}:1,q}$ with both constants sharp (improving King and Koldan's constant $4$ at $p=1$ to the optimal $2^{1-1/q}$); both norms equal $\|\operatorname{Tr}_2(Y)\|_q$ on positive semidefinite matrices.
 3. **Complete inequivalence for $1 < p \le 2$, $q \in [1,\infty) \setminus \{p\}$:** For every $n \ge 1$, an explicit rank-one pure state $Y_n \in (\mathcal{M}_{n+1} \otimes \mathcal{M}_{n+1})^+$ satisfies
    $$2^{-(1+1/q)} n^{\theta(p,q)} \le \frac{\|Y_n\|_{\mathrm{CL}:p,q}}{\|Y_n\|_{\mathrm{NC}:p,q}} \le C_{p,q} n^{\theta(p,q)}, \qquad \theta(p,q) = \frac{p-1}{2}\left|\frac{1}{p} - \frac{1}{q}\right| > 0.$$
-4. **Global upper bound and Lemma 5 obstruction:** $\|Y\|_{\mathrm{CL}:p,q} \le n^{|1/p-1/q|}\|Y\|_{\mathrm{NC}:p,q}$ independently of $m$, and King and Koldan's Lemma 5 lower bound $\|Y\|_{\mathrm{CL}:p,q} \ge c_{p,q}\Psi_{p,q}(Y)$ fails asymptotically for every $1 < p < 2$ and $q \ne p$.
+4. **Global upper bound and Lemma 6 (JOT Lemma 4.1) obstruction:** $\|Y\|_{\mathrm{CL}:p,q} \le n^{|1/p-1/q|}\|Y\|_{\mathrm{NC}:p,q}$ independently of $m$, and King and Koldan's Lemma 6 (JOT Lemma 4.1) lower bound $\|Y\|_{\mathrm{CL}:p,q} \ge c_{p,q}\Psi_{p,q}(Y)$ fails asymptotically for every $1 < p < 2$ and $q \ne p$.
 
 ## Verification Layers
 

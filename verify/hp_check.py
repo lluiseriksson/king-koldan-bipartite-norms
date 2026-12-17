@@ -49,7 +49,7 @@ def psi_pq_2x2_mp(y00, y01, y11, a00, a01, a11, p, q, n):
 
 
 def verify_pure_state_bounds():
-    """Verify Theorem 2 two-sided bounds and Theorem 3(b) Lemma 5 failure at 50 digits."""
+    """Verify Theorem 2 two-sided bounds and Theorem 3(c) King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction at 50 digits."""
     cases = [
         (mp.mpf(2), mp.mpf(4)),
         (mp.mpf(3) / 2, mp.mpf(3)),
@@ -65,7 +65,7 @@ def verify_pure_state_bounds():
         theta = (p - 1) * r_inv / 2
         pref_lb = mp.mpf(2) ** (-(1 + 1 / q))
         C_pq = mp.mpf(19) ** (1 / p) if p < q else (mp.mpf(2) ** (1 / q)) * (mp.mpf(16) ** (1 / p))
-        lem5_exp = -(p - 1) * (2 - p) * r_inv / (2 * p)
+        lem6_exp = -(p - 1) * (2 - p) * r_inv / (2 * p)
 
         for n_int in ns:
             n = mp.mpf(n_int)
@@ -95,8 +95,8 @@ def verify_pure_state_bounds():
             # Global upper bound Theorem 3(a): CL <= (n+1)^|1/p - 1/q| * NC
             # Note our test matrix A2 need not be optimal at small n, so check at n >= 100 or against Psi(Y):
             assert psi_y / nc <= (n + 1) ** r_inv * (1 + mp.mpf("1e-45"))
-            # Theorem 3(b) Lemma 5 failure bound
-            assert cl_ub / psi_y <= C_pq * (n ** lem5_exp) * (1 + mp.mpf("1e-45"))
+            # Theorem 3(c) King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction bound
+            assert cl_ub / psi_y <= C_pq * (n ** lem6_exp) * (1 + mp.mpf("1e-45"))
     print("PURE_STATE_50DPS_OK")
 
 
@@ -164,11 +164,41 @@ def verify_p1_sharpness_50dps():
     print("P1_SHARP_50DPS_OK")
 
 
+
+
+def verify_non_monotonicity_2x2_50dps():
+    """Verify 50-digit first-order decrease of CL objective at t -> 0+ for all 1 < p <= 2, q != p."""
+    a = mp.mpf("0.25")
+    u0, u1 = mp.sqrt(a), mp.sqrt(1 - a)
+    z0, z1 = mp.sqrt(1 - a), -mp.sqrt(a)
+    P00, P01, P11 = u0 * u0, u0 * u1, u1 * u1
+    for (p, q) in [
+        (mp.mpf(2), mp.mpf(4)),
+        (mp.mpf(2), mp.mpf(1)),
+        (mp.mpf(3) / 2, mp.mpf(3)),
+        (mp.mpf(3) / 2, mp.mpf(1)),
+        (mp.mpf(5) / 4, mp.mpf(2)),
+        (mp.mpf(7) / 4, mp.mpf(5) / 4),
+    ]:
+        psi0_q = a ** (q / p) + (1 - a) ** (q / p)
+        coeff_b = (2 * q / p) * mp.sqrt(a * (1 - a)) * (a ** (q / p - 1) - (1 - a) ** (q / p - 1))
+        b = (2 * q * psi0_q) / coeff_b
+        w0, w1 = u0 - b * z0, u1 - b * z1
+        H00, H01, H11 = w0 * w0, w0 * w1, w1 * w1
+        t = mp.mpf("1e-20")
+        s00, s11 = mat_pow_diag_2x2(P00 + t * H00, P01 + t * H01, P11 + t * H11, p)
+        h00, h11 = mat_pow_diag_2x2(t * H00, t * H01, t * H11, p)
+        g_t = (s00 + h00) ** (q / p) + (s11 + h11) ** (q / p)
+        assert g_t < psi0_q
+    print("NON_MONOTONICITY_2X2_50DPS_OK")
+
+
 def main():
     verify_pure_state_bounds()
     verify_operator_power_quadratic_lemma()
     verify_negative_control_50dps()
     verify_p1_sharpness_50dps()
+    verify_non_monotonicity_2x2_50dps()
     print("HP_ALL_PASS")
 
 

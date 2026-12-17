@@ -10,9 +10,9 @@ Certifies:
 4. Growth exponent positivity iff p > 1 and q != p.
 5. Unified upper-triangle and lower-triangle exponent & test-matrix balance identities.
 6. Unified prefactor identity -(1 + 1/q) for both triangles.
-7. Lemma 5 obstruction exponent identity and strict negativity iff 1 < p < 2 and q != p.
+7. King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction exponent identity and strict negativity iff 1 < p < 2 and q != p.
 8. Sharp p = 1 E_12 AM-GM lower bound (x^2 + y^2 >= 2*s^2 when x*y >= s^2).
-9. Exact integer benchmark bounds at (2, 1, 2^12), (2, 1, 2^16), and (3/2, 1, 2^36).
+9. Exact integer lower-bound benchmark evaluations at (2, 1, 2^12), (2, 1, 2^16), and (3/2, 1, 2^36).
 -/
 
 namespace KingKoldan
@@ -236,16 +236,16 @@ theorem prefactor_unified_identity (a b c d : Int) :
   have hb : -b * c = -(b * c) := Int.neg_mul b c
   constructor <;> omega
 
-/-- Cleared-denominator Lemma 5 obstruction exponent identity:
+/-- Cleared-denominator King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction exponent identity:
     (p - 1)/2 - (p - 1)/p = -(p - 1)*(2 - p)/(2*p), multiplied by 2*a*b. -/
-theorem lemma5_failure_exponent_identity (a b : Int) :
+theorem lemma6_failure_exponent_identity (a b : Int) :
     a * (a - b) - 2 * b * (a - b) = -((a - b) * (2 * b - a)) := by
   rw [← Int.sub_mul, Int.mul_comm (a - b) (2 * b - a), ← Int.neg_mul]
   have h : a - 2 * b = -(2 * b - a) := by omega
   rw [h]
 
-/-- The Lemma 5 obstruction exponent is strictly negative iff 1 < p < 2 (for p = a/b in [1, 2]). -/
-theorem lemma5_failure_neg_iff (a b : Int) (h1 : b ≤ a) (h2 : a ≤ 2 * b) :
+/-- The King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction exponent is strictly negative iff 1 < p < 2 (for p = a/b in [1, 2]). -/
+theorem lemma6_failure_neg_iff (a b : Int) (h1 : b ≤ a) (h2 : a ≤ 2 * b) :
     -((a - b) * (2 * b - a)) < 0 ↔ (b < a ∧ a < 2 * b) := by
   constructor
   · intro hlt
@@ -279,7 +279,7 @@ theorem p1_e12_amgm_lower_bound (x y s : Int) (h : s * s ≤ x * y) :
     omega
   exact ⟨by omega, by omega⟩
 
-/-- Exact integer benchmark certificates for Theorem 2:
+/-- Exact integer lower-bound evaluations for Theorem 2:
     at (p=2, q=1, n=2^12): 2^(12*(1/4) - 2) = 2;
     at (p=2, q=1, n=2^16): 2^(16*(1/4) - 2) = 4;
     at (p=3/2, q=1, n=2^36): 2^(36*(1/12) - 2) = 2. -/

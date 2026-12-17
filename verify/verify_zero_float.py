@@ -158,26 +158,26 @@ def verify_exponent_algebra():
                 assert f_exp - nc_exp == theta
                 # Upper test matrix balance: -1/r + (p-2)*theta == p*(theta - 1/r)
                 assert -r_inv + (p - 2) * theta == p * (theta - r_inv)
-                # Lemma 5 failure exponent: (theta - 1/r) - (-1/(p*r)) == -(p-1)*(2-p)/(2*p*r)
-                lem5_exp = (theta - r_inv) - (-r_inv / p)
-                assert lem5_exp == -(p - 1) * (2 - p) * r_inv / (2 * p)
+                # King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction exponent: (theta - 1/r) - (-1/(p*r)) == -(p-1)*(2-p)/(2*p*r)
+                lem6_exp = (theta - r_inv) - (-r_inv / p)
+                assert lem6_exp == -(p - 1) * (2 - p) * r_inv / (2 * p)
                 if 1 < p < 2:
-                    assert lem5_exp < 0
+                    assert lem6_exp < 0
                 else:
-                    assert lem5_exp == 0
+                    assert lem6_exp == 0
             elif q < p:
                 # Lower triangle: F exponent == theta, NC exponent == 0
                 f_exp = (w1 * (p * r_inv - r_inv)) / p
                 assert f_exp == theta
                 # Upper test matrix balance: p/r - 1/r + (p-2)*theta == p*theta
                 assert p * r_inv - r_inv + (p - 2) * theta == p * theta
-                # Lemma 5 failure exponent: theta - (1/r - 1/(p*r)) == -(p-1)*(2-p)/(2*p*r)
-                lem5_exp = theta - (r_inv - r_inv / p)
-                assert lem5_exp == -(p - 1) * (2 - p) * r_inv / (2 * p)
+                # King-Koldan Lemma 6 (JOT Lemma 4.1) obstruction exponent: theta - (1/r - 1/(p*r)) == -(p-1)*(2-p)/(2*p*r)
+                lem6_exp = theta - (r_inv - r_inv / p)
+                assert lem6_exp == -(p - 1) * (2 - p) * r_inv / (2 * p)
                 if 1 < p < 2:
-                    assert lem5_exp < 0
+                    assert lem6_exp < 0
                 else:
-                    assert lem5_exp == 0
+                    assert lem6_exp == 0
             checked += 1
     return checked
 
@@ -242,7 +242,7 @@ def verify_p1_sharp_certificates():
         cl_lo, cl_hi = rat_pow_interval(Fraction(2, 1), -exp_num, exp_den, scale_digits=20)
         assert cl_lo * hi >= Fraction(1, 1) - Fraction(1, 10 ** 18)
         assert cl_hi * lo <= Fraction(1, 1) + Fraction(1, 10 ** 18)
-        # Compare against King-Koldan Theorem 1(b) constant 2^(3 - 1/1) = 4
+        # Compare against King-Koldan Theorem 2 (JOT Theorem 1.5) constant 2^(3 - 1/1) = 4
         assert hi <= Fraction(2, 1) < Fraction(4, 1)
         s_val = format_floor_match(lo, hi, digits=6)
         results.append((q, s_val))
